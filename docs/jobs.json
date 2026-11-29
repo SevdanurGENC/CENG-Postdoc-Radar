@@ -883,32 +883,6 @@
    ],
    "note": "Eşleşen: systems neuroscience"
   },
-  "m-naturecareers-job-12864714-postdoctoral-researcher-f-m-x-event-segmentation-and-laminar-7t-fmri-in-alzheimer-s-disease": {
-   "id": "m-naturecareers-job-12864714-postdoctoral-researcher-f-m-x-event-segmentation-and-laminar-7t-fmri-in-alzheimer-s-disease",
-   "title": "Postdoctoral Researcher (f/m/x) — Event Segmentation and Laminar 7T fMRI in Alzheimer's Disease...",
-   "url": "https://www.nature.com/naturecareers/job/12864714/postdoctoral-researcher-f-m-x-event-segmentation-and-laminar-7t-fmri-in-alzheimer-s-disease-/",
-   "source": "Nature Careers",
-   "institution": "Helmholtz Association of German Research Centres",
-   "country": "Almanya",
-   "deadline": "2026-11-14",
-   "topic": "Nöro",
-   "relevance": 2,
-   "matched": [
-    "fmri",
-    "neuroimaging"
-   ],
-   "langs": [
-    "Python",
-    "R",
-    "MATLAB"
-   ],
-   "foundAt": "2026-10-29",
-   "langsChecked": true,
-   "emails": [
-    "david.berron@dzne.de"
-   ],
-   "note": "Eşleşen: fmri, neuroimaging"
-  },
   "nature-com-naturecareers-job-12866113-postdoctoral-research-associate-radiology": {
    "id": "nature-com-naturecareers-job-12866113-postdoctoral-research-associate-radiology",
    "title": "Postdoctoral Research Associate - Radiology",
@@ -3224,10 +3198,122 @@
     "e.gavves@uva.nl"
    ],
    "note": "Eşleşen: computer vision, ai"
+  },
+  "euraxess-ec-europa-eu-jobs-483853": {
+   "id": "euraxess-ec-europa-eu-jobs-483853",
+   "title": "Postdoctorate in computational neuroscience (M/F)",
+   "url": "https://euraxess.ec.europa.eu/jobs/483853",
+   "source": "EURAXESS",
+   "institution": "CNRS - National Center for Scientific Research",
+   "country": "Fransa",
+   "deadline": "2026-12-19",
+   "topic": "Nöro",
+   "relevance": 3,
+   "matched": [
+    "computational neuroscience",
+    "neural network",
+    "ai"
+   ],
+   "langs": [],
+   "foundAt": "2026-11-29",
+   "langsChecked": true,
+   "emails": [],
+   "note": "Eşleşen: computational neuroscience, neural network, ai"
+  },
+  "quantiki-org-position-three-postdoctoral-research-positions-quantum-computing": {
+   "id": "quantiki-org-position-three-postdoctoral-research-positions-quantum-computing",
+   "title": "Three postdoctoral research positions in quantum computing",
+   "url": "https://www.quantiki.org/position/three-postdoctoral-research-positions-quantum-computing",
+   "source": "Quantiki",
+   "institution": "",
+   "country": "Almanya",
+   "deadline": "2027-01-31",
+   "topic": "Kuantum",
+   "relevance": 3,
+   "matched": [
+    "quantum computing",
+    "quantum algorithm",
+    "quantum information"
+   ],
+   "langs": [],
+   "foundAt": "2026-11-29",
+   "langsChecked": true,
+   "emails": [
+    "jense@physik.fu-berlin.de",
+    "applicationsqmio@gmail.com"
+   ],
+   "note": "Eşleşen: quantum computing, quantum algorithm, quantum information"
+  },
+  "nature-com-naturecareers-job-12866174-postdoctoral-research-associate-ai-machine-learning-for-biochemistry": {
+   "id": "nature-com-naturecareers-job-12866174-postdoctoral-research-associate-ai-machine-learning-for-biochemistry",
+   "title": "Postdoctoral Research Associate - AI/machine learning for biochemistry",
+   "url": "https://www.nature.com/naturecareers/job/12866174/postdoctoral-research-associate-ai-machine-learning-for-biochemistry/",
+   "source": "Nature Careers",
+   "institution": "Ludwig Princeton Branch, Princeton University",
+   "country": "ABD",
+   "deadline": "2026-12-27",
+   "topic": "Biyo",
+   "relevance": 3,
+   "matched": [
+    "computational biology",
+    "drug discovery",
+    "machine learning",
+    "artificial intelligence"
+   ],
+   "langs": [],
+   "foundAt": "2026-11-29",
+   "langsChecked": true,
+   "emails": [],
+   "note": "Eşleşen: computational biology, drug discovery, machine learning, artificial intelligence"
+  },
+  "euraxess-ec-europa-eu-jobs-483851": {
+   "id": "euraxess-ec-europa-eu-jobs-483851",
+   "title": "Postdoc in Artificial Intelligence, Digital Methods and Social Science",
+   "url": "https://euraxess.ec.europa.eu/jobs/483851",
+   "source": "EURAXESS",
+   "institution": "Aalborg Universitet",
+   "country": "Danimarka",
+   "deadline": "2027-01-03",
+   "topic": "ML",
+   "relevance": 2,
+   "matched": [
+    "artificial intelligence",
+    "ai"
+   ],
+   "langs": [
+    "Python",
+    "R"
+   ],
+   "foundAt": "2026-11-29",
+   "langsChecked": true,
+   "emails": [],
+   "note": "Eşleşen: artificial intelligence, ai"
+  },
+  "euraxess-ec-europa-eu-jobs-483854": {
+   "id": "euraxess-ec-europa-eu-jobs-483854",
+   "title": "Postdoc in statistical physics for biology (M/F)",
+   "url": "https://euraxess.ec.europa.eu/jobs/483854",
+   "source": "EURAXESS",
+   "institution": "CNRS - National Center for Scientific Research",
+   "country": "Fransa",
+   "deadline": "2026-12-19",
+   "topic": "Biyo",
+   "relevance": 2,
+   "matched": [
+    "genomics",
+    "omics",
+    "ai"
+   ],
+   "langs": [],
+   "foundAt": "2026-11-29",
+   "langsChecked": true,
+   "emails": [],
+   "note": "Eşleşen: genomics, omics, ai"
   }
  },
- "lastRun": "2026-11-28T14:07:23.006Z",
+ "lastRun": "2026-11-29T14:08:56.253Z",
  "log": [
+  "29/11 17:08  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 7 aday, 5 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 14 sn",
   "28/11 17:07  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 36 sn",
   "28/11 03:00  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 3 aday, 1 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 48 sn",
   "27/11 17:57  bot: 90 sayfa (79 açıldı, 11 açılmadı: AcademicPositions, EURAXESS), 7 aday, 5 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 14 sn",
@@ -3286,11 +3372,10 @@
   "31/10 13:53  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 6 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 20 sn",
   "30/10 23:42  bot: 90 sayfa (59 açıldı, 31 açılmadı: AcademicPositions, Nature Careers, CRA Career Center, Science Careers, EURAXESS, Nature Careers ABD), 7 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 16 sn",
   "30/10 14:20  bot: 90 sayfa (59 açıldı, 31 açılmadı: AcademicPositions, AcademicTransfer, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 10 aday, 3 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 18 sn",
-  "30/10 00:03  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, Nature Careers ABD, EURAXESS), 9 aday, 1 yeni ilan, 2 eski ilan okundu, 0 süresi geçmiş ilan silindi, 20 sn",
-  "29/10 15:22  bot: 90 sayfa (60 açıldı, 30 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD, Quantiki), 6 aday, 0 yeni ilan, 10 eski ilan okundu, 0 süresi geçmiş ilan silindi, 51 sn"
+  "30/10 00:03  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, Nature Careers ABD, EURAXESS), 9 aday, 1 yeni ilan, 2 eski ilan okundu, 0 süresi geçmiş ilan silindi, 20 sn"
  ],
  "repo": "SevdanurGENC/CENG-Postdoc-Radar",
- "lastAdded": 2,
+ "lastAdded": 5,
  "lastStats": {
   "pages": 90,
   "ok": 73,
@@ -3300,9 +3385,9 @@
    "Science Careers",
    "EURAXESS"
   ],
-  "candidates": 4,
-  "added": 2,
+  "candidates": 7,
+  "added": 5,
   "backfilled": 0,
-  "seconds": 36
+  "seconds": 14
  }
 }
