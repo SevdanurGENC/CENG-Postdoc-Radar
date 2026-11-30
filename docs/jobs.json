@@ -1,23 +1,5 @@
 {
  "jobs": {
-  "quantiki-org-position-2-year-postdoctoral-researcher-abstractions-quantum-software": {
-   "id": "quantiki-org-position-2-year-postdoctoral-researcher-abstractions-quantum-software",
-   "title": "2-year Postdoctoral Researcher in Abstractions for Quantum Software",
-   "institution": "University of Southern Denmark (SDU) – Quantum Hub",
-   "country": "Danimarka",
-   "deadline": "2026-11-15",
-   "url": "https://www.quantiki.org/position/2-year-postdoctoral-researcher-abstractions-quantum-software",
-   "source": "Quantiki",
-   "topic": "Kuantum",
-   "relevance": 3,
-   "note": "Kuantum yazılım ve programlama soyutlamaları. Melih Kandemir de SDU'da.",
-   "foundAt": "2026-10-24",
-   "langs": [],
-   "langsChecked": true,
-   "emails": [
-    "qm@sdu.dk"
-   ]
-  },
   "quantiki-org-position-rinn-quantum-postdoctoral-fellowships-2027-ireland": {
    "id": "quantiki-org-position-rinn-quantum-postdoctoral-fellowships-2027-ireland",
    "title": "Rinn Quantum Postdoctoral Fellowships 2027",
@@ -188,26 +170,6 @@
    "relevance": 1,
    "note": "ML güvenliği ve test.",
    "foundAt": "2026-10-24"
-  },
-  "uu-nl-en-organisation-working-at-utrecht-university-jobs-postdoc-on-geodata-science-and-geoai": {
-   "id": "uu-nl-en-organisation-working-at-utrecht-university-jobs-postdoc-on-geodata-science-and-geoai",
-   "title": "Postdoc on Geodata Science and GeoAI",
-   "institution": "Utrecht University",
-   "country": "Hollanda",
-   "deadline": "2026-11-15",
-   "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/postdoc-on-geodata-science-and-geoai",
-   "source": "Utrecht University",
-   "topic": "ML",
-   "relevance": 1,
-   "note": "Sağlık boyutu var ama GIS doktorası isteniyor.",
-   "foundAt": "2026-10-24",
-   "langs": [
-    "Python"
-   ],
-   "langsChecked": true,
-   "emails": [
-    "s.m.labib@uu.nl"
-   ]
   },
   "nature-com-naturecareers-job-12865937-postdoctoral-associate-cancer-bioinformatics-biostatistics-and-multi-omics": {
    "id": "nature-com-naturecareers-job-12865937-postdoctoral-associate-cancer-bioinformatics-biostatistics-and-multi-omics",
@@ -1156,25 +1118,6 @@
    "langsChecked": true,
    "emails": []
   },
-  "quantiki-org-position-theory-hybrid-quantum-systems-1": {
-   "id": "quantiki-org-position-theory-hybrid-quantum-systems-1",
-   "title": "Theory of hybrid quantum systems",
-   "url": "https://www.quantiki.org/position/theory-hybrid-quantum-systems-1",
-   "source": "Quantiki",
-   "institution": "",
-   "country": "Fransa",
-   "deadline": "2026-11-15",
-   "topic": "Kuantum",
-   "relevance": 1,
-   "matched": [],
-   "langs": [],
-   "foundAt": "2026-10-29",
-   "note": "",
-   "langsChecked": true,
-   "emails": [
-    "mattia.walschaers@lkb.upmc.fr"
-   ]
-  },
   "quantiki-org-position-postdoctoral-and-phd-opportunities-quantum-information-theory-university-brescia-italy": {
    "id": "quantiki-org-position-postdoctoral-and-phd-opportunities-quantum-information-theory-university-brescia-italy",
    "title": "Postdoctoral and PhD Opportunities in Quantum Information Theory - University of Brescia, Italy",
@@ -2018,30 +1961,6 @@
     "applications@wmi.badw.de"
    ],
    "note": "Eşleşen: quantum computing, quantum computer, qubit"
-  },
-  "euraxess-ec-europa-eu-jobs-480407": {
-   "id": "euraxess-ec-europa-eu-jobs-480407",
-   "title": "Predoctoral Researcher (FPI) - J.Selent (FIMIM3348-SELENT)",
-   "url": "https://euraxess.ec.europa.eu/jobs/480407",
-   "source": "EURAXESS",
-   "institution": "Hospital del Mar Research Institute",
-   "country": "İspanya",
-   "deadline": "2026-11-15",
-   "topic": "Biyo",
-   "relevance": 2,
-   "matched": [
-    "bioinformatics",
-    "biomedical"
-   ],
-   "langs": [
-    "Python"
-   ],
-   "foundAt": "2026-11-14",
-   "langsChecked": true,
-   "emails": [
-    "people@researchmar.net"
-   ],
-   "note": "Eşleşen: bioinformatics, biomedical"
   },
   "quantiki-org-position-research-fellows-quantum-many-body-physics": {
    "id": "quantiki-org-position-research-fellows-quantum-many-body-physics",
@@ -3309,10 +3228,114 @@
    "langsChecked": true,
    "emails": [],
    "note": "Eşleşen: genomics, omics, ai"
+  },
+  "quantiki-org-position-postdoc-quantum-estimation-theory-and-metrology-university-luxembourg": {
+   "id": "quantiki-org-position-postdoc-quantum-estimation-theory-and-metrology-university-luxembourg",
+   "title": "Postdoc in Quantum Estimation Theory and Metrology at the University of Luxembourg",
+   "url": "https://www.quantiki.org/position/postdoc-quantum-estimation-theory-and-metrology-university-luxembourg",
+   "source": "Quantiki",
+   "institution": "the University of Luxembourg",
+   "country": "Lüksemburg",
+   "deadline": "2027-01-15",
+   "topic": "Kuantum",
+   "relevance": 2,
+   "matched": [
+    "quantum information",
+    "quantum technologies"
+   ],
+   "langs": [],
+   "foundAt": "2026-11-30",
+   "langsChecked": true,
+   "emails": [],
+   "note": "Eşleşen: quantum information, quantum technologies"
+  },
+  "quantiki-org-position-postdoc-quantum-information-nicolaus-copernicus-university-poland": {
+   "id": "quantiki-org-position-postdoc-quantum-information-nicolaus-copernicus-university-poland",
+   "title": "Postdoc in quantum information at Nicolaus Copernicus University, Poland",
+   "url": "https://www.quantiki.org/position/postdoc-quantum-information-nicolaus-copernicus-university-poland",
+   "source": "Quantiki",
+   "institution": "Nicolaus Copernicus University (UMK)",
+   "country": "Polonya",
+   "deadline": "2026-12-20",
+   "topic": "Kuantum",
+   "relevance": 2,
+   "matched": [
+    "quantum information",
+    "quantum technologies"
+   ],
+   "langs": [
+    "Scala"
+   ],
+   "foundAt": "2026-11-30",
+   "langsChecked": true,
+   "emails": [
+    "giosca@umk.pl"
+   ],
+   "note": "Eşleşen: quantum information, quantum technologies"
+  },
+  "oeaw-ac-at-jobs-jh-gd3i2rbr71v3lfc1thu49oy8mz6pipo": {
+   "id": "oeaw-ac-at-jobs-jh-gd3i2rbr71v3lfc1thu49oy8mz6pipo",
+   "title": "Principal Researcher – Advancing Acoustics with AI/ML",
+   "url": "https://www.oeaw.ac.at/jobs?jh=gd3i2rbr71v3lfc1thu49oy8mz6pipo",
+   "source": "Bernstein Network",
+   "institution": "Austrian Academy of Sciences",
+   "country": "Avusturya",
+   "deadline": "2027-01-06",
+   "topic": "Nöro",
+   "relevance": 2,
+   "matched": [
+    "ai"
+   ],
+   "langs": [],
+   "foundAt": "2026-11-30",
+   "note": "Eşleşen: ai"
+  },
+  "oeaw-ac-at-jobs-jh-z6uso6xanchn7buz4f9a4fmnouytw7d": {
+   "id": "oeaw-ac-at-jobs-jh-z6uso6xanchn7buz4f9a4fmnouytw7d",
+   "title": "Principal Researcher – Fundamentals of AI/ML",
+   "url": "https://www.oeaw.ac.at/jobs?jh=z6uso6xanchn7buz4f9a4fmnouytw7d",
+   "source": "Bernstein Network",
+   "institution": "Austrian Academy of Sciences",
+   "country": "Avusturya",
+   "deadline": "2027-01-06",
+   "topic": "Nöro",
+   "relevance": 2,
+   "matched": [
+    "ai"
+   ],
+   "langs": [],
+   "foundAt": "2026-11-30",
+   "note": "Eşleşen: ai"
+  },
+  "e-com-naturecareers-job-12867320-postdoctoral-scientist-machine-learning-cancer-dynamics-group-LinkSource-PremiumListing": {
+   "id": "e-com-naturecareers-job-12867320-postdoctoral-scientist-machine-learning-cancer-dynamics-group-LinkSource-PremiumListing",
+   "title": "Postdoctoral Scientist (Machine Learning) – Cancer Dynamics Group",
+   "url": "https://www.nature.com/naturecareers/job/12867320/postdoctoral-scientist-machine-learning-cancer-dynamics-group/?LinkSource=PremiumListing",
+   "source": "Nature Careers",
+   "institution": "CRUK Manchester Institute",
+   "country": "Birleşik Krallık",
+   "deadline": "2027-01-04",
+   "topic": "Biyo",
+   "relevance": 3,
+   "matched": [
+    "bioinformatics",
+    "computational biology",
+    "omics",
+    "machine learning",
+    "deep learning"
+   ],
+   "langs": [],
+   "foundAt": "2026-11-30",
+   "langsChecked": true,
+   "emails": [
+    "samra.turajllic@cruk.manchester.ac.uk"
+   ],
+   "note": "Eşleşen: bioinformatics, computational biology, omics, machine learning"
   }
  },
- "lastRun": "2026-11-29T14:08:56.253Z",
+ "lastRun": "2026-11-30T16:49:50.029Z",
  "log": [
+  "30/11 19:49  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 8 aday, 5 yeni ilan, 0 eski ilan okundu, 4 süresi geçmiş ilan silindi, 17 sn",
   "29/11 17:08  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 7 aday, 5 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 14 sn",
   "28/11 17:07  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 36 sn",
   "28/11 03:00  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 3 aday, 1 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 48 sn",
@@ -3371,8 +3394,7 @@
   "31/10 22:55  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 6 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 14 sn",
   "31/10 13:53  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 6 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 20 sn",
   "30/10 23:42  bot: 90 sayfa (59 açıldı, 31 açılmadı: AcademicPositions, Nature Careers, CRA Career Center, Science Careers, EURAXESS, Nature Careers ABD), 7 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 16 sn",
-  "30/10 14:20  bot: 90 sayfa (59 açıldı, 31 açılmadı: AcademicPositions, AcademicTransfer, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 10 aday, 3 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 18 sn",
-  "30/10 00:03  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, Nature Careers ABD, EURAXESS), 9 aday, 1 yeni ilan, 2 eski ilan okundu, 0 süresi geçmiş ilan silindi, 20 sn"
+  "30/10 14:20  bot: 90 sayfa (59 açıldı, 31 açılmadı: AcademicPositions, AcademicTransfer, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 10 aday, 3 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 18 sn"
  ],
  "repo": "SevdanurGENC/CENG-Postdoc-Radar",
  "lastAdded": 5,
@@ -3385,9 +3407,9 @@
    "Science Careers",
    "EURAXESS"
   ],
-  "candidates": 7,
+  "candidates": 8,
   "added": 5,
   "backfilled": 0,
-  "seconds": 14
+  "seconds": 17
  }
 }
