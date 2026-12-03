@@ -639,27 +639,6 @@
    ],
    "note": "Eşleşen: bioinformatics, computational biology, systems biology, machine learning"
   },
-  "m-naturecareers-job-12865863-postdoctoral-fellowship-in-ai-advanced-materials-and-planetary-health-at-bidmap-uc-berkeley": {
-   "id": "m-naturecareers-job-12865863-postdoctoral-fellowship-in-ai-advanced-materials-and-planetary-health-at-bidmap-uc-berkeley",
-   "title": "Postdoctoral Fellowship in AI, Advanced Materials, and Planetary Health At BIDMaP, UC Berkeley",
-   "url": "https://www.nature.com/naturecareers/job/12865863/-postdoctoral-fellowship-in-ai-advanced-materials-and-planetary-health-at-bidmap-uc-berkeley/",
-   "source": "Nature Careers",
-   "institution": "UC Berkeley, Bakar Institute of Digital Materials for the Planet",
-   "country": "ABD",
-   "deadline": "2026-11-18",
-   "topic": "ML",
-   "relevance": 2,
-   "matched": [
-    "machine learning",
-    "data science",
-    "ai"
-   ],
-   "langs": [],
-   "foundAt": "2026-10-29",
-   "langsChecked": true,
-   "emails": [],
-   "note": "Eşleşen: machine learning, data science, ai"
-  },
   "aturecareers-job-12866174-postdoctoral-research-associate-ai-machine-learning-for-biochemistry-LinkSource-PremiumListing": {
    "id": "aturecareers-job-12866174-postdoctoral-research-associate-ai-machine-learning-for-biochemistry-LinkSource-PremiumListing",
    "title": "Postdoctoral Research Associate - AI/machine learning for biochemistry",
@@ -3353,10 +3332,178 @@
     "qcn-application@lists.tu-berlin.de"
    ],
    "note": "Eşleşen: quantum information, quantum technologies"
+  },
+  "com-naturecareers-job-12867393-postdoc-glastonbury-lab-flagship-research-program-scientific-ai-LinkSource-PremiumListing": {
+   "id": "com-naturecareers-job-12867393-postdoc-glastonbury-lab-flagship-research-program-scientific-ai-LinkSource-PremiumListing",
+   "title": "Postdoc Glastonbury Lab - Flagship Research Program Scientific AI",
+   "url": "https://www.nature.com/naturecareers/job/12867393/postdoc-glastonbury-lab-flagship-research-program-scientific-ai/?LinkSource=PremiumListing",
+   "source": "Nature Careers",
+   "institution": "Human Technopole",
+   "country": "İtalya",
+   "deadline": "2027-01-06",
+   "topic": "Biyo",
+   "relevance": 3,
+   "matched": [
+    "genomics",
+    "omics",
+    "biomedical",
+    "machine learning",
+    "foundation model"
+   ],
+   "langs": [
+    "Git"
+   ],
+   "foundAt": "2026-12-03",
+   "langsChecked": true,
+   "emails": [],
+   "note": "Eşleşen: genomics, omics, biomedical, machine learning"
+  },
+  "lists-cnsorg-org-hyperkitty-list-comp-neuro-lists-cnsorg-org-thread-UVW5UVUEIA7VYUUSYETCYM6IXPIHD4SR": {
+   "id": "lists-cnsorg-org-hyperkitty-list-comp-neuro-lists-cnsorg-org-thread-UVW5UVUEIA7VYUUSYETCYM6IXPIHD4SR",
+   "title": "PhD and postdoc positions in computational neuroscience – Panzeri Lab at UKE Hamburg",
+   "url": "https://lists.cnsorg.org/hyperkitty/list/comp-neuro@lists.cnsorg.org/thread/UVW5UVUEIA7VYUUSYETCYM6IXPIHD4SR/",
+   "source": "comp-neuro listesi",
+   "institution": "UKE Hamburg",
+   "country": "Almanya",
+   "deadline": null,
+   "topic": "Nöro",
+   "relevance": 3,
+   "matched": [
+    "computational neuroscience",
+    "eeg",
+    "fmri",
+    "machine learning",
+    "neural network"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-03",
+   "langsChecked": true,
+   "emails": [
+    "comp-neuro@lists.cnsorg.org",
+    "s.panzeri@uke.de",
+    "stefano.panzeri@gmail.com",
+    "comp-neuro@lists.cnsorg.org-UVW5UVUEIA7VYUUSYETCYM6IXPIHD4SR.mbox.gz"
+   ],
+   "note": "Eşleşen: computational neuroscience, eeg, fmri, machine learning"
+  },
+  "nature-com-naturecareers-job-12867406-post-doctoral-research-fellow-biostatistics": {
+   "id": "nature-com-naturecareers-job-12867406-post-doctoral-research-fellow-biostatistics",
+   "title": "Post-Doctoral Research Fellow - Biostatistics",
+   "url": "https://www.nature.com/naturecareers/job/12867406/post-doctoral-research-fellow-biostatistics/",
+   "source": "Nature Careers",
+   "institution": "Fred Hutchinson Cancer Center",
+   "country": "ABD",
+   "deadline": "2027-01-31",
+   "topic": "Biyo",
+   "relevance": 3,
+   "matched": [
+    "bioinformatics",
+    "biomedical",
+    "clinical data",
+    "artificial intelligence",
+    "data science"
+   ],
+   "langs": [
+    "Python",
+    "R"
+   ],
+   "foundAt": "2026-12-03",
+   "langsChecked": true,
+   "emails": [],
+   "note": "Eşleşen: bioinformatics, biomedical, clinical data, artificial intelligence"
+  },
+  "nature-com-naturecareers-job-12866288-multiple-postdoctoral-fellow-positions-cryo-em-and-cryo-et-emory-university": {
+   "id": "nature-com-naturecareers-job-12866288-multiple-postdoctoral-fellow-positions-cryo-em-and-cryo-et-emory-university",
+   "title": "Multiple Postdoctoral Fellow Positions - Cryo-EM & Cryo-ET | Emory University",
+   "url": "https://www.nature.com/naturecareers/job/12866288/multiple-postdoctoral-fellow-positions-cryo-em-and-cryo-et-emory-university/",
+   "source": "Nature Careers",
+   "institution": "Emory University School of Medicine - Liang Laboratory",
+   "country": "ABD",
+   "deadline": "2026-12-31",
+   "topic": "Biyo",
+   "relevance": 2,
+   "matched": [
+    "biomedical"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-03",
+   "langsChecked": true,
+   "emails": [
+    "bo.liang@emory.edu"
+   ],
+   "note": "Eşleşen: biomedical"
+  },
+  "jobs-ac-uk-job-DTV165-research-associate-in-epigenomics": {
+   "id": "jobs-ac-uk-job-DTV165-research-associate-in-epigenomics",
+   "title": "Research Associate in Epigenomics",
+   "url": "https://www.jobs.ac.uk/job/DTV165/research-associate-in-epigenomics",
+   "source": "jobs.ac.uk",
+   "institution": "Imperial College London",
+   "country": "Birleşik Krallık",
+   "deadline": "2027-01-06",
+   "topic": "Biyo",
+   "relevance": 3,
+   "matched": [
+    "bioinformatics",
+    "genomics",
+    "multi-omics"
+   ],
+   "langs": [
+    "Python",
+    "R"
+   ],
+   "foundAt": "2026-12-03",
+   "langsChecked": true,
+   "emails": [
+    "a.nott@imperial.ac.uk"
+   ],
+   "note": "Eşleşen: bioinformatics, genomics, multi-omics"
+  },
+  "euraxess-ec-europa-eu-jobs-484627": {
+   "id": "euraxess-ec-europa-eu-jobs-484627",
+   "title": "Postdoctoral researcher - First Team - Maciej Cieśla group 12/2026",
+   "url": "https://euraxess.ec.europa.eu/jobs/484627",
+   "source": "EURAXESS",
+   "institution": "EURAXESS",
+   "country": "Polonya",
+   "deadline": "2026-12-27",
+   "topic": "Biyo",
+   "relevance": 2,
+   "matched": [
+    "bioinformatics"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-03",
+   "langsChecked": true,
+   "emails": [],
+   "note": "Eşleşen: bioinformatics"
+  },
+  "euraxess-ec-europa-eu-jobs-484621": {
+   "id": "euraxess-ec-europa-eu-jobs-484621",
+   "title": "Postdoctoral researcher in Data Science and Computational Ecology (M/F)",
+   "url": "https://euraxess.ec.europa.eu/jobs/484621",
+   "source": "EURAXESS",
+   "institution": "EURAXESS",
+   "country": "Fransa",
+   "deadline": "2027-01-03",
+   "topic": "ML",
+   "relevance": 2,
+   "matched": [
+    "data science"
+   ],
+   "langs": [
+    "Python",
+    "Linux"
+   ],
+   "foundAt": "2026-12-03",
+   "langsChecked": true,
+   "emails": [],
+   "note": "Eşleşen: data science"
   }
  },
- "lastRun": "2026-12-01T23:44:15.128Z",
+ "lastRun": "2026-12-03T04:51:37.215Z",
  "log": [
+  "03/12 07:51  bot: 90 sayfa (72 açıldı, 18 açılmadı: AcademicPositions, Science Careers, EURAXESS, Quantiki), 9 aday, 7 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 30 sn",
   "02/12 02:44  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 8 aday, 5 yeni ilan, 0 eski ilan okundu, 4 süresi geçmiş ilan silindi, 19 sn",
   "30/11 19:49  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 8 aday, 5 yeni ilan, 0 eski ilan okundu, 4 süresi geçmiş ilan silindi, 17 sn",
   "29/11 17:08  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 7 aday, 5 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 14 sn",
@@ -3415,23 +3562,23 @@
   "01/11 23:27  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 6 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 16 sn",
   "01/11 14:48  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 6 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn",
   "31/10 22:55  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 6 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 14 sn",
-  "31/10 13:53  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 6 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 20 sn",
-  "30/10 23:42  bot: 90 sayfa (59 açıldı, 31 açılmadı: AcademicPositions, Nature Careers, CRA Career Center, Science Careers, EURAXESS, Nature Careers ABD), 7 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 16 sn"
+  "31/10 13:53  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 6 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 20 sn"
  ],
  "repo": "SevdanurGENC/CENG-Postdoc-Radar",
- "lastAdded": 5,
+ "lastAdded": 7,
  "lastStats": {
   "pages": 90,
-  "ok": 73,
-  "fail": 17,
+  "ok": 72,
+  "fail": 18,
   "failedSources": [
    "AcademicPositions",
    "Science Careers",
-   "EURAXESS"
+   "EURAXESS",
+   "Quantiki"
   ],
-  "candidates": 8,
-  "added": 5,
+  "candidates": 9,
+  "added": 7,
   "backfilled": 0,
-  "seconds": 19
+  "seconds": 30
  }
 }
