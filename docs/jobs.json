@@ -3556,10 +3556,106 @@
     "comp-neuro@lists.cnsorg.org-6KCBJGKTXABR3AGXURPMG53FIJEIUG45.mbox.gz"
    ],
    "note": "Eşleşen: computational neuroscience, neuroai, spiking neural network, neural network"
+  },
+  "lists-cnsorg-org-hyperkitty-list-comp-neuro-lists-cnsorg-org-thread-H7OAKRWX5TJUMSLBBLCCEVQCKRJV2375": {
+   "id": "lists-cnsorg-org-hyperkitty-list-comp-neuro-lists-cnsorg-org-thread-H7OAKRWX5TJUMSLBBLCCEVQCKRJV2375",
+   "title": "PhD and Postdoctoral Positions in Computational Neuroscience at the Technical University of Munich",
+   "url": "https://lists.cnsorg.org/hyperkitty/list/comp-neuro@lists.cnsorg.org/thread/H7OAKRWX5TJUMSLBBLCCEVQCKRJV2375/",
+   "source": "comp-neuro listesi",
+   "institution": "the Technical University of Munich",
+   "country": "Almanya",
+   "deadline": null,
+   "topic": "Nöro",
+   "relevance": 3,
+   "matched": [
+    "computational neuroscience",
+    "machine learning",
+    "neural network"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-04",
+   "langsChecked": true,
+   "emails": [
+    "comp-neuro@lists.cnsorg.org",
+    "gabriele.kroeppelt@tum.de",
+    "comp-neuro@lists.cnsorg.org-H7OAKRWX5TJUMSLBBLCCEVQCKRJV2375.mbox.gz"
+   ],
+   "note": "Eşleşen: computational neuroscience, machine learning, neural network"
+  },
+  "lists-cnsorg-org-hyperkitty-list-comp-neuro-lists-cnsorg-org-thread-BJKP7PHRU6OQMDEBPQJCS55TIK2A4M7R": {
+   "id": "lists-cnsorg-org-hyperkitty-list-comp-neuro-lists-cnsorg-org-thread-BJKP7PHRU6OQMDEBPQJCS55TIK2A4M7R",
+   "title": "Postdoc position in computational modeling Tilburg University",
+   "url": "https://lists.cnsorg.org/hyperkitty/list/comp-neuro@lists.cnsorg.org/thread/BJKP7PHRU6OQMDEBPQJCS55TIK2A4M7R/",
+   "source": "comp-neuro listesi",
+   "institution": "",
+   "country": "Hollanda",
+   "deadline": null,
+   "topic": "Nöro",
+   "relevance": 2,
+   "matched": [
+    "neuroinformatics",
+    "computational neuroscience",
+    "eeg"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-04",
+   "langsChecked": true,
+   "emails": [
+    "comp-neuro@lists.cnsorg.org",
+    "comp-neuro@lists.cnsorg.org-BJKP7PHRU6OQMDEBPQJCS55TIK2A4M7R.mbox.gz"
+   ],
+   "note": "Eşleşen: neuroinformatics, computational neuroscience, eeg"
+  },
+  "euraxess-ec-europa-eu-jobs-485411": {
+   "id": "euraxess-ec-europa-eu-jobs-485411",
+   "title": "Postdoctoral Researcher",
+   "url": "https://euraxess.ec.europa.eu/jobs/485411",
+   "source": "EURAXESS",
+   "institution": "Nencki Institute of Experimental Biology",
+   "country": "Polonya",
+   "deadline": "2026-12-31",
+   "topic": "Biyo",
+   "relevance": 2,
+   "matched": [
+    "genomics",
+    "omics"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-04",
+   "langsChecked": true,
+   "emails": [
+    "postdoc@nencki.edu.pl",
+    "iod@nencki.edu.pl",
+    "u.dziewulska@nencki.edu.pl"
+   ],
+   "note": "Eşleşen: genomics, omics"
+  },
+  "euraxess-ec-europa-eu-jobs-485405": {
+   "id": "euraxess-ec-europa-eu-jobs-485405",
+   "title": "Post-Doctoral Researcher - Cork University Business School",
+   "url": "https://euraxess.ec.europa.eu/jobs/485405",
+   "source": "EURAXESS",
+   "institution": "University College Cork",
+   "country": "İrlanda",
+   "deadline": "2027-01-08",
+   "topic": "ML",
+   "relevance": 2,
+   "matched": [
+    "ai"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-04",
+   "langsChecked": true,
+   "emails": [
+    "sean.lucey@ucc.ie",
+    "hrresearchqueries@ucc.ie"
+   ],
+   "note": "Eşleşen: ai"
   }
  },
- "lastRun": "2026-12-04T05:52:08.771Z",
+ "lastRun": "2026-12-04T18:59:18.432Z",
  "log": [
+  "04/12 21:59  bot: 90 sayfa (78 açıldı, 12 açılmadı: AcademicPositions, Bernstein Network, EURAXESS), 8 aday, 4 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 18 sn",
   "04/12 08:52  bot: 90 sayfa (72 açıldı, 18 açılmadı: AcademicPositions, AcademicTransfer, Science Careers, EURAXESS), 6 aday, 3 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 17 sn",
   "03/12 07:51  bot: 90 sayfa (72 açıldı, 18 açılmadı: AcademicPositions, Science Careers, EURAXESS, Quantiki), 9 aday, 7 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 30 sn",
   "02/12 02:44  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 8 aday, 5 yeni ilan, 0 eski ilan okundu, 4 süresi geçmiş ilan silindi, 19 sn",
@@ -3618,24 +3714,22 @@
   "03/11 02:27  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, Nature Careers ABD, EURAXESS), 7 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 14 sn",
   "02/11 16:26  bot: 90 sayfa (59 açıldı, 31 açılmadı: AcademicPositions, AcademicTransfer, Nature Careers, Nature Careers ABD, Science Careers, EURAXESS), 8 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn",
   "01/11 23:27  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 6 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 16 sn",
-  "01/11 14:48  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 6 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn",
-  "31/10 22:55  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 6 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 14 sn"
+  "01/11 14:48  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 6 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn"
  ],
  "repo": "SevdanurGENC/CENG-Postdoc-Radar",
- "lastAdded": 3,
+ "lastAdded": 4,
  "lastStats": {
   "pages": 90,
-  "ok": 72,
-  "fail": 18,
+  "ok": 78,
+  "fail": 12,
   "failedSources": [
    "AcademicPositions",
-   "AcademicTransfer",
-   "Science Careers",
+   "Bernstein Network",
    "EURAXESS"
   ],
-  "candidates": 6,
-  "added": 3,
+  "candidates": 8,
+  "added": 4,
   "backfilled": 0,
-  "seconds": 17
+  "seconds": 18
  }
 }
