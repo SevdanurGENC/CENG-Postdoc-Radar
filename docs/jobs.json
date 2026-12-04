@@ -36,24 +36,6 @@
     "elenareimar@gmail.com"
    ]
   },
-  "academictransfer-com-en-jobs-364972-postdoctoral-research-fellow-computational-neurophysiology-of-human-motivation": {
-   "id": "academictransfer-com-en-jobs-364972-postdoctoral-research-fellow-computational-neurophysiology-of-human-motivation",
-   "title": "Postdoctoral research fellow: Computational neurophysiology of human motivation",
-   "institution": "Radboudumc",
-   "country": "Hollanda",
-   "deadline": "2026-11-19",
-   "url": "https://www.academictransfer.com/en/jobs/364972/postdoctoral-research-fellow-computational-neurophysiology-of-human-motivation/",
-   "source": "AcademicTransfer",
-   "topic": "Nöro",
-   "relevance": 2,
-   "note": "Nijmegen'de, Donders çevresinde. Güçlü/Güçlütürk ile aynı şehir.",
-   "foundAt": "2026-10-24",
-   "langs": [],
-   "langsChecked": true,
-   "emails": [
-    "roshan.cools@donders.ru.nl"
-   ]
-  },
   "academicpositions-com-ad-university-of-luxembourg-2026-postdoc-in-computational-biology-and-machine-learning-245699": {
    "id": "academicpositions-com-ad-university-of-luxembourg-2026-postdoc-in-computational-biology-and-machine-learning-245699",
    "title": "Postdoc in Computational Biology and Machine Learning",
@@ -3499,10 +3481,86 @@
    "langsChecked": true,
    "emails": [],
    "note": "Eşleşen: data science"
+  },
+  "nature-com-naturecareers-job-12867458-postdoctoral-fellow-in-ai-for-biology-and-drug-discovery-LinkSource-PremiumListing": {
+   "id": "nature-com-naturecareers-job-12867458-postdoctoral-fellow-in-ai-for-biology-and-drug-discovery-LinkSource-PremiumListing",
+   "title": "Postdoctoral Fellow in AI for Biology and Drug Discovery",
+   "url": "https://www.nature.com/naturecareers/job/12867458/postdoctoral-fellow-in-ai-for-biology-and-drug-discovery/?LinkSource=PremiumListing",
+   "source": "Nature Careers",
+   "institution": "The Hu Lab",
+   "country": "Birleşik Krallık",
+   "deadline": "2027-02-02",
+   "topic": "Biyo",
+   "relevance": 3,
+   "matched": [
+    "omics",
+    "drug discovery",
+    "foundation model",
+    "ai"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-04",
+   "langsChecked": true,
+   "emails": [
+    "phu49@uwo.ca"
+   ],
+   "note": "Eşleşen: omics, drug discovery, foundation model, ai"
+  },
+  "ntiki-org-position-postdoc-position-mathematical-aspects-bosonic-quantum-information-t-C3-A9l-C3-A9com-sudparis-institut": {
+   "id": "ntiki-org-position-postdoc-position-mathematical-aspects-bosonic-quantum-information-t-C3-A9l-C3-A9com-sudparis-institut",
+   "title": "Postdoc position on mathematical aspects of bosonic quantum information at Télécom SudParis, Institut Polytechnique de Paris",
+   "url": "https://www.quantiki.org/position/postdoc-position-mathematical-aspects-bosonic-quantum-information-t%C3%A9l%C3%A9com-sudparis-institut",
+   "source": "Quantiki",
+   "institution": "",
+   "country": "Fransa",
+   "deadline": "2027-01-31",
+   "topic": "Kuantum",
+   "relevance": 2,
+   "matched": [
+    "quantum information",
+    "quantum technologies"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-04",
+   "langsChecked": true,
+   "emails": [
+    "mgj.quantum@proton.me"
+   ],
+   "note": "Eşleşen: quantum information, quantum technologies"
+  },
+  "lists-cnsorg-org-hyperkitty-list-comp-neuro-lists-cnsorg-org-thread-6KCBJGKTXABR3AGXURPMG53FIJEIUG45": {
+   "id": "lists-cnsorg-org-hyperkitty-list-comp-neuro-lists-cnsorg-org-thread-6KCBJGKTXABR3AGXURPMG53FIJEIUG45",
+   "title": "Open positions: Postdoc & research engineers – biological and in silico neural networks – CRNL/Inria, Lyon, France",
+   "url": "https://lists.cnsorg.org/hyperkitty/list/comp-neuro@lists.cnsorg.org/thread/6KCBJGKTXABR3AGXURPMG53FIJEIUG45/",
+   "source": "comp-neuro listesi",
+   "institution": "CRNL/Inria, Lyon, France",
+   "country": "Fransa",
+   "deadline": null,
+   "topic": "Nöro",
+   "relevance": 3,
+   "matched": [
+    "computational neuroscience",
+    "neuroai",
+    "spiking neural network",
+    "neural network"
+   ],
+   "langs": [
+    "Python",
+    "Git"
+   ],
+   "foundAt": "2026-12-04",
+   "langsChecked": true,
+   "emails": [
+    "comp-neuro@lists.cnsorg.org",
+    "francoise.lecaignard@inria.fr",
+    "comp-neuro@lists.cnsorg.org-6KCBJGKTXABR3AGXURPMG53FIJEIUG45.mbox.gz"
+   ],
+   "note": "Eşleşen: computational neuroscience, neuroai, spiking neural network, neural network"
   }
  },
- "lastRun": "2026-12-03T04:51:37.215Z",
+ "lastRun": "2026-12-04T05:52:08.771Z",
  "log": [
+  "04/12 08:52  bot: 90 sayfa (72 açıldı, 18 açılmadı: AcademicPositions, AcademicTransfer, Science Careers, EURAXESS), 6 aday, 3 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 17 sn",
   "03/12 07:51  bot: 90 sayfa (72 açıldı, 18 açılmadı: AcademicPositions, Science Careers, EURAXESS, Quantiki), 9 aday, 7 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 30 sn",
   "02/12 02:44  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 8 aday, 5 yeni ilan, 0 eski ilan okundu, 4 süresi geçmiş ilan silindi, 19 sn",
   "30/11 19:49  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 8 aday, 5 yeni ilan, 0 eski ilan okundu, 4 süresi geçmiş ilan silindi, 17 sn",
@@ -3561,24 +3619,23 @@
   "02/11 16:26  bot: 90 sayfa (59 açıldı, 31 açılmadı: AcademicPositions, AcademicTransfer, Nature Careers, Nature Careers ABD, Science Careers, EURAXESS), 8 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn",
   "01/11 23:27  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 6 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 16 sn",
   "01/11 14:48  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 6 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn",
-  "31/10 22:55  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 6 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 14 sn",
-  "31/10 13:53  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 6 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 20 sn"
+  "31/10 22:55  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 6 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 14 sn"
  ],
  "repo": "SevdanurGENC/CENG-Postdoc-Radar",
- "lastAdded": 7,
+ "lastAdded": 3,
  "lastStats": {
   "pages": 90,
   "ok": 72,
   "fail": 18,
   "failedSources": [
    "AcademicPositions",
+   "AcademicTransfer",
    "Science Careers",
-   "EURAXESS",
-   "Quantiki"
+   "EURAXESS"
   ],
-  "candidates": 9,
-  "added": 7,
+  "candidates": 6,
+  "added": 3,
   "backfilled": 0,
-  "seconds": 30
+  "seconds": 17
  }
 }
