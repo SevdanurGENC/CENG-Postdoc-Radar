@@ -300,32 +300,6 @@
    "emails": [],
    "note": "Eşleşen: computational biology, genomics, omics, machine learning"
   },
-  "nature-com-naturecareers-job-12865555-postdoctoral-research-in-plant-regulatory-genomics-and-artificial-intelligence": {
-   "id": "nature-com-naturecareers-job-12865555-postdoctoral-research-in-plant-regulatory-genomics-and-artificial-intelligence",
-   "title": "Postdoctoral research in plant regulatory genomics and artificial intelligence",
-   "url": "https://www.nature.com/naturecareers/job/12865555/postdoctoral-research-in-plant-regulatory-genomics-and-artificial-intelligence/",
-   "source": "Nature Careers",
-   "institution": "Aarhus University (AU)",
-   "country": "Danimarka",
-   "deadline": "2026-11-20",
-   "topic": "Biyo",
-   "relevance": 3,
-   "matched": [
-    "bioinformatics",
-    "genomics",
-    "omics",
-    "deep learning",
-    "artificial intelligence"
-   ],
-   "langs": [],
-   "foundAt": "2026-10-29",
-   "langsChecked": true,
-   "emails": [
-    "ramstein@qgg.au.dk",
-    "koo@cshl.edu"
-   ],
-   "note": "Eşleşen: bioinformatics, genomics, omics, deep learning"
-  },
   "nature-com-naturecareers-job-12864661-postdoctoral-scholar-in-visual-system-neurobiology-and-multi-omics": {
    "id": "nature-com-naturecareers-job-12864661-postdoctoral-scholar-in-visual-system-neurobiology-and-multi-omics",
    "title": "Postdoctoral Scholar in Visual System Neurobiology & Multi-Omics",
@@ -545,30 +519,6 @@
     "yniquet@cea.fr"
    ],
    "note": "Eşleşen: quantum computing, quantum information, qubit"
-  },
-  "quantiki-org-position-postdoc-quantum-microwave-optics-conversion-cnrs": {
-   "id": "quantiki-org-position-postdoc-quantum-microwave-optics-conversion-cnrs",
-   "title": "Postdoc in quantum microwave-to-optics conversion at CNRS",
-   "url": "https://www.quantiki.org/position/postdoc-quantum-microwave-optics-conversion-cnrs",
-   "source": "Quantiki",
-   "institution": "CNRS",
-   "country": "Fransa",
-   "deadline": "2026-11-20",
-   "topic": "Kuantum",
-   "relevance": 2,
-   "matched": [
-    "quantum information",
-    "qubit",
-    "quantum technologies"
-   ],
-   "langs": [],
-   "foundAt": "2026-10-29",
-   "langsChecked": true,
-   "emails": [
-    "Julien.renard@neel.cnrs.fr",
-    "jeremie.viennot@neel.cnrs.fr"
-   ],
-   "note": "Eşleşen: quantum information, qubit, quantum technologies"
   },
   "quantiki-org-position-postdoctoral-fellowship-position-rydberg-optical-tweezer-arrays": {
    "id": "quantiki-org-position-postdoctoral-fellowship-position-rydberg-optical-tweezer-arrays",
@@ -851,30 +801,6 @@
     "jian.xu@stjude.org"
    ],
    "note": "Eşleşen: bioinformatics, computational biology, genomics"
-  },
-  "nature-com-naturecareers-job-12864865-postdoctoral-fellow-on-gene-and-metabolism-targeting-therapeutics": {
-   "id": "nature-com-naturecareers-job-12864865-postdoctoral-fellow-on-gene-and-metabolism-targeting-therapeutics",
-   "title": "Postdoctoral Fellow on Gene- and Metabolism-Targeting Therapeutics",
-   "url": "https://www.nature.com/naturecareers/job/12864865/postdoctoral-fellow-on-gene-and-metabolism-targeting-therapeutics/",
-   "source": "Nature Careers ABD",
-   "institution": "St Jude Children's Research Hospital",
-   "country": "ABD",
-   "deadline": "2026-11-20",
-   "topic": "Biyo",
-   "relevance": 2,
-   "matched": [
-    "bioinformatics",
-    "computational biology",
-    "genomics",
-    "ai"
-   ],
-   "langs": [],
-   "foundAt": "2026-10-29",
-   "langsChecked": true,
-   "emails": [
-    "jian.xu@stjude.org"
-   ],
-   "note": "Eşleşen: bioinformatics, computational biology, genomics, ai"
   },
   "nature-com-naturecareers-job-12865304-postdoctoral-research-fellow-computational-genomics-hovestadt-lab": {
    "id": "nature-com-naturecareers-job-12865304-postdoctoral-research-fellow-computational-genomics-hovestadt-lab",
@@ -3651,10 +3577,118 @@
     "hrresearchqueries@ucc.ie"
    ],
    "note": "Eşleşen: ai"
+  },
+  "bernstein-network-de-wp-content-uploads-2026-12-261204-Stellenangebot-Gjorgjieva-pdf": {
+   "id": "bernstein-network-de-wp-content-uploads-2026-12-261204-Stellenangebot-Gjorgjieva-pdf",
+   "title": "PhD and Postdoctoral Positions in Computational Neuroscience",
+   "url": "https://bernstein-network.de/wp-content/uploads/2026/12/261204_Stellenangebot_Gjorgjieva.pdf",
+   "source": "Bernstein Network",
+   "institution": "Technical University of Munich / BCCN Munich",
+   "country": "Almanya",
+   "deadline": null,
+   "topic": "Nöro",
+   "relevance": 3,
+   "matched": [
+    "computational neuroscience"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-05",
+   "langsChecked": true,
+   "emails": [
+    "elenareimar@gmail.com"
+   ],
+   "note": "Eşleşen: computational neuroscience"
+  },
+  "bernstein-network-de-wp-content-uploads-2026-11-261106-Stellenangebot-WHaefner-pdf": {
+   "id": "bernstein-network-de-wp-content-uploads-2026-11-261106-Stellenangebot-WHaefner-pdf",
+   "title": "Postdoctoral position at Rochester University",
+   "url": "https://bernstein-network.de/wp-content/uploads/2026/11/261106_Stellenangebot_WHaefner.pdf",
+   "source": "Bernstein Network",
+   "institution": "Department of Brain & Cognitive Sciences at the University of Rochester",
+   "country": "ABD",
+   "deadline": null,
+   "topic": "Nöro",
+   "relevance": 2,
+   "matched": [],
+   "langs": [],
+   "foundAt": "2026-12-05",
+   "langsChecked": true,
+   "emails": [
+    "ralf.haefner@rochester.edu",
+    "gdeangelis@ur.rochester.edu"
+   ],
+   "note": ""
+  },
+  "nature-com-naturecareers-job-12866415-nyu-langone-health-postdoctoral-research-fellow-rheumatology-najjar-lab": {
+   "id": "nature-com-naturecareers-job-12866415-nyu-langone-health-postdoctoral-research-fellow-rheumatology-najjar-lab",
+   "title": "NYU Langone Health - Postdoctoral Research Fellow – Rheumatology, Najjar Lab",
+   "url": "https://www.nature.com/naturecareers/job/12866415/nyu-langone-health-postdoctoral-research-fellow-rheumatology-najjar-lab/",
+   "source": "Nature Careers",
+   "institution": "NYU Langone Health",
+   "country": "ABD",
+   "deadline": "2027-01-03",
+   "topic": "Biyo",
+   "relevance": 2,
+   "matched": [
+    "bioinformatics",
+    "computational biology",
+    "genomics"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-05",
+   "langsChecked": true,
+   "emails": [],
+   "note": "Eşleşen: bioinformatics, computational biology, genomics"
+  },
+  "euraxess-ec-europa-eu-jobs-485499": {
+   "id": "euraxess-ec-europa-eu-jobs-485499",
+   "title": "Postdoctoral position in high-throughput single-molecule biophysics",
+   "url": "https://euraxess.ec.europa.eu/jobs/485499",
+   "source": "EURAXESS",
+   "institution": "EURAXESS",
+   "country": "Hollanda",
+   "deadline": "2027-01-31",
+   "topic": "Biyo",
+   "relevance": 2,
+   "matched": [
+    "biomedical"
+   ],
+   "langs": [
+    "Python",
+    "C++"
+   ],
+   "foundAt": "2026-12-05",
+   "langsChecked": true,
+   "emails": [],
+   "note": "Eşleşen: biomedical"
+  },
+  "euraxess-ec-europa-eu-jobs-485501": {
+   "id": "euraxess-ec-europa-eu-jobs-485501",
+   "title": "Senior researcher agro-economic modelling of EU Common Agricultural Policy",
+   "url": "https://euraxess.ec.europa.eu/jobs/485501",
+   "source": "EURAXESS",
+   "institution": "Wageningen University and Research Centre via AcademicTransfer",
+   "country": "Hollanda",
+   "deadline": "2027-01-04",
+   "topic": "Biyo",
+   "relevance": 2,
+   "matched": [
+    "omics",
+    "ai"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-05",
+   "langsChecked": true,
+   "emails": [
+    "rob.swinkels@wur.nl",
+    "recruitement.ssg@wur.nl"
+   ],
+   "note": "Eşleşen: omics, ai"
   }
  },
- "lastRun": "2026-12-04T18:59:18.432Z",
+ "lastRun": "2026-12-05T14:14:50.434Z",
  "log": [
+  "05/12 17:14  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 8 aday, 5 yeni ilan, 0 eski ilan okundu, 3 süresi geçmiş ilan silindi, 20 sn",
   "04/12 21:59  bot: 90 sayfa (78 açıldı, 12 açılmadı: AcademicPositions, Bernstein Network, EURAXESS), 8 aday, 4 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 18 sn",
   "04/12 08:52  bot: 90 sayfa (72 açıldı, 18 açılmadı: AcademicPositions, AcademicTransfer, Science Careers, EURAXESS), 6 aday, 3 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 17 sn",
   "03/12 07:51  bot: 90 sayfa (72 açıldı, 18 açılmadı: AcademicPositions, Science Careers, EURAXESS, Quantiki), 9 aday, 7 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 30 sn",
@@ -3713,23 +3747,22 @@
   "03/11 15:44  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 8 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 20 sn",
   "03/11 02:27  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, Nature Careers ABD, EURAXESS), 7 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 14 sn",
   "02/11 16:26  bot: 90 sayfa (59 açıldı, 31 açılmadı: AcademicPositions, AcademicTransfer, Nature Careers, Nature Careers ABD, Science Careers, EURAXESS), 8 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn",
-  "01/11 23:27  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 6 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 16 sn",
-  "01/11 14:48  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 6 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn"
+  "01/11 23:27  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 6 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 16 sn"
  ],
  "repo": "SevdanurGENC/CENG-Postdoc-Radar",
- "lastAdded": 4,
+ "lastAdded": 5,
  "lastStats": {
   "pages": 90,
-  "ok": 78,
-  "fail": 12,
+  "ok": 73,
+  "fail": 17,
   "failedSources": [
    "AcademicPositions",
-   "Bernstein Network",
+   "Science Careers",
    "EURAXESS"
   ],
   "candidates": 8,
-  "added": 4,
+  "added": 5,
   "backfilled": 0,
-  "seconds": 18
+  "seconds": 20
  }
 }
