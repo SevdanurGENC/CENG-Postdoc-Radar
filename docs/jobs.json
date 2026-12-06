@@ -544,33 +544,6 @@
    ],
    "note": "Eşleşen: quantum information, qubit, quantum technologies, ai"
   },
-  "nature-com-naturecareers-job-12864921-postdoctoral-fellow-in-computational-systems-biology-at-cic-biogune": {
-   "id": "nature-com-naturecareers-job-12864921-postdoctoral-fellow-in-computational-systems-biology-at-cic-biogune",
-   "title": "Postdoctoral Fellow in Computational Systems Biology at CIC bioGUNE",
-   "url": "https://www.nature.com/naturecareers/job/12864921/postdoctoral-fellow-in-computational-systems-biology-at-cic-biogune/",
-   "source": "Nature Careers",
-   "institution": "CIC bioGUNE (Asociación Centro de Investigación Cooperativa en Biociencias)",
-   "country": "İspanya",
-   "deadline": "2026-11-22",
-   "topic": "Biyo",
-   "relevance": 3,
-   "matched": [
-    "bioinformatics",
-    "computational biology",
-    "systems biology",
-    "machine learning"
-   ],
-   "langs": [
-    "Python",
-    "R"
-   ],
-   "foundAt": "2026-10-29",
-   "langsChecked": true,
-   "emails": [
-    "adelsol@cicbiogune.es"
-   ],
-   "note": "Eşleşen: bioinformatics, computational biology, systems biology, machine learning"
-  },
   "aturecareers-job-12866174-postdoctoral-research-associate-ai-machine-learning-for-biochemistry-LinkSource-PremiumListing": {
    "id": "aturecareers-job-12866174-postdoctoral-research-associate-ai-machine-learning-for-biochemistry-LinkSource-PremiumListing",
    "title": "Postdoctoral Research Associate - AI/machine learning for biochemistry",
@@ -1940,25 +1913,6 @@
    "langsChecked": true,
    "emails": [],
    "note": "Eşleşen: software testing"
-  },
-  "nature-com-naturecareers-job-12866042-postdoctoral-appointee-laser-and-radiation-effects-on-microelectronics-onsite": {
-   "id": "nature-com-naturecareers-job-12866042-postdoctoral-appointee-laser-and-radiation-effects-on-microelectronics-onsite",
-   "title": "Postdoctoral Appointee - Laser and Radiation Effects on Microelectronics, Onsite",
-   "url": "https://www.nature.com/naturecareers/job/12866042/postdoctoral-appointee-laser-and-radiation-effects-on-microelectronics-onsite/",
-   "source": "Nature Careers ABD",
-   "institution": "Sandia National Laboratories",
-   "country": "ABD",
-   "deadline": "2026-11-22",
-   "topic": "Yazılım",
-   "relevance": 2,
-   "matched": [
-    "test automation"
-   ],
-   "langs": [],
-   "foundAt": "2026-11-17",
-   "langsChecked": true,
-   "emails": [],
-   "note": "Eşleşen: test automation"
   },
   "euraxess-ec-europa-eu-jobs-480711": {
    "id": "euraxess-ec-europa-eu-jobs-480711",
@@ -3734,8 +3688,9 @@
    "note": "Eşleşen: computational neuroscience, neural network"
   }
  },
- "lastRun": "2026-12-06T14:19:36.507Z",
+ "lastRun": "2026-12-06T22:45:52.568Z",
  "log": [
+  "07/12 01:45  bot: 90 sayfa (79 açıldı, 11 açılmadı: AcademicPositions, EURAXESS), 4 aday, 0 yeni ilan, 0 eski ilan okundu, 2 süresi geçmiş ilan silindi, 17 sn",
   "06/12 17:19  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 6 aday, 3 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 17 sn",
   "06/12 01:41  bot: 90 sayfa (79 açıldı, 11 açılmadı: AcademicPositions, EURAXESS), 4 aday, 0 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 15 sn",
   "05/12 17:14  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 8 aday, 5 yeni ilan, 0 eski ilan okundu, 3 süresi geçmiş ilan silindi, 20 sn",
@@ -3794,22 +3749,20 @@
   "05/11 00:50  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Nature Careers ABD, Science Careers, EURAXESS), 6 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 28 sn",
   "04/11 15:56  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 6 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn",
   "04/11 00:42  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 7 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn",
-  "03/11 15:44  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 8 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 20 sn",
-  "03/11 02:27  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, Nature Careers ABD, EURAXESS), 7 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 14 sn"
+  "03/11 15:44  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 8 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 20 sn"
  ],
  "repo": "SevdanurGENC/CENG-Postdoc-Radar",
- "lastAdded": 3,
+ "lastAdded": 0,
  "lastStats": {
   "pages": 90,
-  "ok": 73,
-  "fail": 17,
+  "ok": 79,
+  "fail": 11,
   "failedSources": [
    "AcademicPositions",
-   "Science Careers",
    "EURAXESS"
   ],
-  "candidates": 6,
-  "added": 3,
+  "candidates": 4,
+  "added": 0,
   "backfilled": 0,
   "seconds": 17
  }
