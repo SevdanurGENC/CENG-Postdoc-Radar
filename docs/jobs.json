@@ -3661,10 +3661,82 @@
     "recruitement.ssg@wur.nl"
    ],
    "note": "Eşleşen: omics, ai"
+  },
+  "nature-com-naturecareers-job-12866452-postdoctoral-position-in-bioinformatics-and-gene-regulation": {
+   "id": "nature-com-naturecareers-job-12866452-postdoctoral-position-in-bioinformatics-and-gene-regulation",
+   "title": "Postdoctoral Position in Bioinformatics and Gene Regulation",
+   "url": "https://www.nature.com/naturecareers/job/12866452/postdoctoral-position-in-bioinformatics-and-gene-regulation/",
+   "source": "Nature Careers",
+   "institution": "Ashwin Woodhoo - CiMUS USC",
+   "country": "İspanya",
+   "deadline": "2027-01-19",
+   "topic": "Biyo",
+   "relevance": 3,
+   "matched": [
+    "bioinformatics",
+    "computational biology",
+    "omics"
+   ],
+   "langs": [
+    "Python",
+    "R"
+   ],
+   "foundAt": "2026-12-06",
+   "langsChecked": true,
+   "emails": [
+    "ashwin.woodhoo@usc.es"
+   ],
+   "note": "Eşleşen: bioinformatics, computational biology, omics"
+  },
+  "euraxess-ec-europa-eu-jobs-485630": {
+   "id": "euraxess-ec-europa-eu-jobs-485630",
+   "title": "Postdoc in Computational Biology and Machine Learning",
+   "url": "https://euraxess.ec.europa.eu/jobs/485630",
+   "source": "EURAXESS",
+   "institution": "University of Luxembourg",
+   "country": "Lüksemburg",
+   "deadline": "2027-12-05",
+   "topic": "Biyo",
+   "relevance": 3,
+   "matched": [
+    "computational biology",
+    "systems biology",
+    "machine learning"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-06",
+   "langsChecked": true,
+   "emails": [],
+   "note": "Eşleşen: computational biology, systems biology, machine learning"
+  },
+  "lists-cnsorg-org-hyperkitty-list-comp-neuro-lists-cnsorg-org-thread-3LVPANCALOIRWHVLXCUFP3JNU4H7I3PU": {
+   "id": "lists-cnsorg-org-hyperkitty-list-comp-neuro-lists-cnsorg-org-thread-3LVPANCALOIRWHVLXCUFP3JNU4H7I3PU",
+   "title": "Postdoc openings in neuroscience of cognition (Tian Lab @ NYU)",
+   "url": "https://lists.cnsorg.org/hyperkitty/list/comp-neuro@lists.cnsorg.org/thread/3LVPANCALOIRWHVLXCUFP3JNU4H7I3PU/",
+   "source": "comp-neuro listesi",
+   "institution": "",
+   "country": "ABD",
+   "deadline": null,
+   "topic": "Nöro",
+   "relevance": 2,
+   "matched": [
+    "computational neuroscience",
+    "neural network"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-06",
+   "langsChecked": true,
+   "emails": [
+    "comp-neuro@lists.cnsorg.org",
+    "lucas.tian@nyu.edu",
+    "comp-neuro@lists.cnsorg.org-3LVPANCALOIRWHVLXCUFP3JNU4H7I3PU.mbox.gz"
+   ],
+   "note": "Eşleşen: computational neuroscience, neural network"
   }
  },
- "lastRun": "2026-12-05T22:41:12.907Z",
+ "lastRun": "2026-12-06T14:19:36.507Z",
  "log": [
+  "06/12 17:19  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 6 aday, 3 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 17 sn",
   "06/12 01:41  bot: 90 sayfa (79 açıldı, 11 açılmadı: AcademicPositions, EURAXESS), 4 aday, 0 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 15 sn",
   "05/12 17:14  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 8 aday, 5 yeni ilan, 0 eski ilan okundu, 3 süresi geçmiş ilan silindi, 20 sn",
   "04/12 21:59  bot: 90 sayfa (78 açıldı, 12 açılmadı: AcademicPositions, Bernstein Network, EURAXESS), 8 aday, 4 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 18 sn",
@@ -3723,22 +3795,22 @@
   "04/11 15:56  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 6 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn",
   "04/11 00:42  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 7 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn",
   "03/11 15:44  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 8 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 20 sn",
-  "03/11 02:27  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, Nature Careers ABD, EURAXESS), 7 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 14 sn",
-  "02/11 16:26  bot: 90 sayfa (59 açıldı, 31 açılmadı: AcademicPositions, AcademicTransfer, Nature Careers, Nature Careers ABD, Science Careers, EURAXESS), 8 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn"
+  "03/11 02:27  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, Nature Careers ABD, EURAXESS), 7 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 14 sn"
  ],
  "repo": "SevdanurGENC/CENG-Postdoc-Radar",
- "lastAdded": 0,
+ "lastAdded": 3,
  "lastStats": {
   "pages": 90,
-  "ok": 79,
-  "fail": 11,
+  "ok": 73,
+  "fail": 17,
   "failedSources": [
    "AcademicPositions",
+   "Science Careers",
    "EURAXESS"
   ],
-  "candidates": 4,
-  "added": 0,
+  "candidates": 6,
+  "added": 3,
   "backfilled": 0,
-  "seconds": 15
+  "seconds": 17
  }
 }
