@@ -3686,10 +3686,107 @@
     "comp-neuro@lists.cnsorg.org-3LVPANCALOIRWHVLXCUFP3JNU4H7I3PU.mbox.gz"
    ],
    "note": "Eşleşen: computational neuroscience, neural network"
+  },
+  "ecareers-job-12867518-postdoctoral-or-phd-position-f-m-d-in-algorithms-for-the-analysis-of-multiscale-and-multimodal-sin": {
+   "id": "ecareers-job-12867518-postdoctoral-or-phd-position-f-m-d-in-algorithms-for-the-analysis-of-multiscale-and-multimodal-sin",
+   "title": "Postdoctoral or PhD position (f/m/d) in algorithms for the analysis of multiscale and multimodal sin",
+   "url": "https://www.nature.com/naturecareers/job/12867518/postdoctoral-or-phd-position-f-m-d-in-algorithms-for-the-analysis-of-multiscale-and-multimodal-sin/",
+   "source": "Nature Careers",
+   "institution": "Uniklinik RWTH Aachen",
+   "country": "Almanya",
+   "deadline": "2027-01-06",
+   "topic": "Biyo",
+   "relevance": 2,
+   "matched": [
+    "bioinformatics",
+    "computational biology",
+    "genomics",
+    "machine learning",
+    "deep learning"
+   ],
+   "langs": [
+    "PyTorch",
+    "TensorFlow"
+   ],
+   "foundAt": "2026-12-07",
+   "langsChecked": true,
+   "emails": [
+    "ivan.costa@rwth-aachen.de"
+   ],
+   "note": "Eşleşen: bioinformatics, computational biology, genomics, machine learning"
+  },
+  "lists-cnsorg-org-hyperkitty-list-comp-neuro-lists-cnsorg-org-thread-QDXEZNDAECXEANQ23CT43O2VVIDOYM3X": {
+   "id": "lists-cnsorg-org-hyperkitty-list-comp-neuro-lists-cnsorg-org-thread-QDXEZNDAECXEANQ23CT43O2VVIDOYM3X",
+   "title": "Postdoc position in Paris: language models with human-like working memory (ENS-PSL / NYU)",
+   "url": "https://lists.cnsorg.org/hyperkitty/list/comp-neuro@lists.cnsorg.org/thread/QDXEZNDAECXEANQ23CT43O2VVIDOYM3X/",
+   "source": "comp-neuro listesi",
+   "institution": "",
+   "country": "Fransa",
+   "deadline": "2027-01-31",
+   "topic": "Nöro",
+   "relevance": 2,
+   "matched": [
+    "neuroai"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-07",
+   "langsChecked": true,
+   "emails": [
+    "comp-neuro@lists.cnsorg.org",
+    "comp-neuro@lists.cnsorg.org-QDXEZNDAECXEANQ23CT43O2VVIDOYM3X.mbox.gz"
+   ],
+   "note": "Eşleşen: neuroai"
+  },
+  "euraxess-ec-europa-eu-jobs-485716": {
+   "id": "euraxess-ec-europa-eu-jobs-485716",
+   "title": "Research Fellowship in GIScience, Historical Maps and Artificial Intelligence - Geomodlab_2026",
+   "url": "https://euraxess.ec.europa.eu/jobs/485716",
+   "source": "EURAXESS",
+   "institution": "Instituto de Geografia e Ordenamento do Território da Universidade de Lisboa",
+   "country": "Portekiz",
+   "deadline": "2026-12-22",
+   "topic": "ML",
+   "relevance": 2,
+   "matched": [
+    "deep learning",
+    "artificial intelligence"
+   ],
+   "langs": [
+    "Python",
+    "R"
+   ],
+   "foundAt": "2026-12-07",
+   "langsChecked": true,
+   "emails": [
+    "bolsas-ceg@igot.ulisboa.pt",
+    "projetos@igot.ulisboa.pt"
+   ],
+   "note": "Eşleşen: deep learning, artificial intelligence"
+  },
+  "quantiki-org-position-postdoctoral-researcher-superconducting-circuits": {
+   "id": "quantiki-org-position-postdoctoral-researcher-superconducting-circuits",
+   "title": "Postdoctoral researcher in superconducting circuits",
+   "url": "https://www.quantiki.org/position/postdoctoral-researcher-superconducting-circuits",
+   "source": "Quantiki",
+   "institution": "",
+   "country": "Finlandiya",
+   "deadline": "2026-12-31",
+   "topic": "Kuantum",
+   "relevance": 2,
+   "matched": [
+    "quantum information",
+    "quantum technologies"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-07",
+   "langsChecked": true,
+   "emails": [],
+   "note": "Eşleşen: quantum information, quantum technologies"
   }
  },
- "lastRun": "2026-12-06T22:45:52.568Z",
+ "lastRun": "2026-12-07T16:53:55.200Z",
  "log": [
+  "07/12 19:53  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 7 aday, 4 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 17 sn",
   "07/12 01:45  bot: 90 sayfa (79 açıldı, 11 açılmadı: AcademicPositions, EURAXESS), 4 aday, 0 yeni ilan, 0 eski ilan okundu, 2 süresi geçmiş ilan silindi, 17 sn",
   "06/12 17:19  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 6 aday, 3 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 17 sn",
   "06/12 01:41  bot: 90 sayfa (79 açıldı, 11 açılmadı: AcademicPositions, EURAXESS), 4 aday, 0 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 15 sn",
@@ -3748,21 +3845,21 @@
   "05/11 16:06  bot: 90 sayfa (63 açıldı, 27 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 18 sn",
   "05/11 00:50  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Nature Careers ABD, Science Careers, EURAXESS), 6 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 28 sn",
   "04/11 15:56  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 6 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn",
-  "04/11 00:42  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 7 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn",
-  "03/11 15:44  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 8 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 20 sn"
+  "04/11 00:42  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 7 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn"
  ],
  "repo": "SevdanurGENC/CENG-Postdoc-Radar",
- "lastAdded": 0,
+ "lastAdded": 4,
  "lastStats": {
   "pages": 90,
-  "ok": 79,
-  "fail": 11,
+  "ok": 73,
+  "fail": 17,
   "failedSources": [
    "AcademicPositions",
+   "Science Careers",
    "EURAXESS"
   ],
-  "candidates": 4,
-  "added": 0,
+  "candidates": 7,
+  "added": 4,
   "backfilled": 0,
   "seconds": 17
  }
