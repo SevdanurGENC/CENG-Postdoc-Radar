@@ -3782,10 +3782,53 @@
    "langsChecked": true,
    "emails": [],
    "note": "Eşleşen: quantum information, quantum technologies"
+  },
+  "nature-com-naturecareers-job-12867586-postdoc-in-trustworthy-ai-ai-security-and-cybersecurity": {
+   "id": "nature-com-naturecareers-job-12867586-postdoc-in-trustworthy-ai-ai-security-and-cybersecurity",
+   "title": "Postdoc in Trustworthy AI, AI Security, and Cybersecurity",
+   "url": "https://www.nature.com/naturecareers/job/12867586/postdoc-in-trustworthy-ai-ai-security-and-cybersecurity/",
+   "source": "Nature Careers",
+   "institution": "University of Luxembourg",
+   "country": "Lüksemburg",
+   "deadline": "2027-02-06",
+   "topic": "ML",
+   "relevance": 2,
+   "matched": [
+    "trustworthy ai",
+    "ai"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-08",
+   "langsChecked": true,
+   "emails": [],
+   "note": "Eşleşen: trustworthy ai, ai"
+  },
+  "euraxess-ec-europa-eu-jobs-485967": {
+   "id": "euraxess-ec-europa-eu-jobs-485967",
+   "title": "Predoctoral researcher",
+   "url": "https://euraxess.ec.europa.eu/jobs/485967",
+   "source": "EURAXESS",
+   "institution": "IrsiCaixa AIDS Research Institute",
+   "country": "İspanya",
+   "deadline": "2027-01-15",
+   "topic": "Biyo",
+   "relevance": 2,
+   "matched": [
+    "bioinformatics",
+    "biomedical"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-08",
+   "langsChecked": true,
+   "emails": [
+    "jobs@irsicaixa.es"
+   ],
+   "note": "Eşleşen: bioinformatics, biomedical"
   }
  },
- "lastRun": "2026-12-07T16:53:55.200Z",
+ "lastRun": "2026-12-08T16:35:34.711Z",
  "log": [
+  "08/12 19:35  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 6 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 18 sn",
   "07/12 19:53  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 7 aday, 4 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 17 sn",
   "07/12 01:45  bot: 90 sayfa (79 açıldı, 11 açılmadı: AcademicPositions, EURAXESS), 4 aday, 0 yeni ilan, 0 eski ilan okundu, 2 süresi geçmiş ilan silindi, 17 sn",
   "06/12 17:19  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 6 aday, 3 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 17 sn",
@@ -3844,11 +3887,10 @@
   "06/11 00:57  bot: 90 sayfa (63 açıldı, 27 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 17 sn",
   "05/11 16:06  bot: 90 sayfa (63 açıldı, 27 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 18 sn",
   "05/11 00:50  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Nature Careers ABD, Science Careers, EURAXESS), 6 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 28 sn",
-  "04/11 15:56  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 6 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn",
-  "04/11 00:42  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 7 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn"
+  "04/11 15:56  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 6 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn"
  ],
  "repo": "SevdanurGENC/CENG-Postdoc-Radar",
- "lastAdded": 4,
+ "lastAdded": 2,
  "lastStats": {
   "pages": 90,
   "ok": 73,
@@ -3858,9 +3900,9 @@
    "Science Careers",
    "EURAXESS"
   ],
-  "candidates": 7,
-  "added": 4,
+  "candidates": 6,
+  "added": 2,
   "backfilled": 0,
-  "seconds": 17
+  "seconds": 18
  }
 }
