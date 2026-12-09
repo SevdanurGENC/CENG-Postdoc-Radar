@@ -323,30 +323,6 @@
    ],
    "note": "Eşleşen: bioinformatics, genomics, multi-omics"
   },
-  "eers-job-12865021-postdoctoral-studies-in-in-single-cell-and-computational-biology-scholarship-LinkSource-PremiumListing": {
-   "id": "eers-job-12865021-postdoctoral-studies-in-in-single-cell-and-computational-biology-scholarship-LinkSource-PremiumListing",
-   "title": "Postdoctoral studies in in single-cell and computational biology (scholarship)",
-   "url": "https://www.nature.com/naturecareers/job/12865021/postdoctoral-studies-in-in-single-cell-and-computational-biology-scholarship-/?LinkSource=PremiumListing",
-   "source": "Nature Careers",
-   "institution": "Karolinska Institutet (KI)",
-   "country": "İsveç",
-   "deadline": "2026-11-24",
-   "topic": "Biyo",
-   "relevance": 3,
-   "matched": [
-    "bioinformatics",
-    "computational biology",
-    "single-cell"
-   ],
-   "langs": [
-    "Python",
-    "R"
-   ],
-   "foundAt": "2026-10-29",
-   "langsChecked": true,
-   "emails": [],
-   "note": "Eşleşen: bioinformatics, computational biology, single-cell"
-  },
   "doc-position-for-computational-genomics-ai-precision-oncology-cancer-biology-and-immunobiology-LinkSource-PremiumListing": {
    "id": "doc-position-for-computational-genomics-ai-precision-oncology-cancer-biology-and-immunobiology-LinkSource-PremiumListing",
    "title": "Postdoc Position for Computational Genomics, AI Precision Oncology, Cancer Biology and Immunobiology",
@@ -586,35 +562,6 @@
    "emails": [],
    "note": "Eşleşen: biostatistics, machine learning"
   },
-  "nature-com-naturecareers-job-12865041-ai-ml-postdoctoral-fellow": {
-   "id": "nature-com-naturecareers-job-12865041-ai-ml-postdoctoral-fellow",
-   "title": "AI/ML Postdoctoral Fellow",
-   "url": "https://www.nature.com/naturecareers/job/12865041/ai-ml-postdoctoral-fellow/",
-   "source": "Nature Careers",
-   "institution": "Francis Crick Institute",
-   "country": "Birleşik Krallık",
-   "deadline": "2026-11-24",
-   "topic": "Biyo",
-   "relevance": 3,
-   "matched": [
-    "computational biology",
-    "genomics",
-    "omics",
-    "machine learning",
-    "foundation model"
-   ],
-   "langs": [
-    "Python",
-    "PyTorch",
-    "JAX"
-   ],
-   "foundAt": "2026-10-29",
-   "langsChecked": true,
-   "emails": [
-    "ruby.oluwafemi@crick.ac.uk"
-   ],
-   "note": "Eşleşen: computational biology, genomics, omics, machine learning"
-  },
   "nature-com-naturecareers-job-12865100-postdoctoral-researcher-in-ai-for-digital-forensics": {
    "id": "nature-com-naturecareers-job-12865100-postdoctoral-researcher-in-ai-for-digital-forensics",
    "title": "Postdoctoral Researcher in AI for Digital Forensics",
@@ -703,31 +650,6 @@
     "Yong.Cheng@STJUDE.ORG"
    ],
    "note": "Eşleşen: bioinformatics, computational biology, genomics"
-  },
-  "nature-com-naturecareers-job-12865059-postdoctoral-research-associate-geeleher-lab-dry-lab": {
-   "id": "nature-com-naturecareers-job-12865059-postdoctoral-research-associate-geeleher-lab-dry-lab",
-   "title": "Postdoctoral Research Associate - Geeleher Lab (dry lab)",
-   "url": "https://www.nature.com/naturecareers/job/12865059/postdoctoral-research-associate-geeleher-lab-dry-lab-/",
-   "source": "Nature Careers ABD",
-   "institution": "St Jude Children's Research Hospital",
-   "country": "ABD",
-   "deadline": "2026-11-24",
-   "topic": "Biyo",
-   "relevance": 2,
-   "matched": [
-    "genomics",
-    "omics",
-    "single-cell",
-    "ai"
-   ],
-   "langs": [
-    "Python",
-    "R"
-   ],
-   "foundAt": "2026-10-29",
-   "langsChecked": true,
-   "emails": [],
-   "note": "Eşleşen: genomics, omics, single-cell, ai"
   },
   "nature-com-naturecareers-job-12865931-postdoctoral-research-associate-functional-and-system-metabolism": {
    "id": "nature-com-naturecareers-job-12865931-postdoctoral-research-associate-functional-and-system-metabolism",
@@ -1080,31 +1002,6 @@
    "langsChecked": true,
    "emails": [],
    "note": "Eşleşen: bioinformatics, computational biology, genomics"
-  },
-  "-com-naturecareers-job-12866477-postdoctoral-position-in-mass-spectrometry-based-metabolomics-m-w-d-e13-tv-l-100-percent": {
-   "id": "-com-naturecareers-job-12866477-postdoctoral-position-in-mass-spectrometry-based-metabolomics-m-w-d-e13-tv-l-100-percent",
-   "title": "Postdoctoral Position in Mass Spectrometry-Based Metabolomics (m/w/d, E13 TV-L, 100%)",
-   "url": "https://www.nature.com/naturecareers/job/12866477/postdoctoral-position-in-mass-spectrometry-based-metabolomics-m-w-d-e13-tv-l-100-percent-/",
-   "source": "Nature Careers",
-   "institution": "Eberhard Karls Universität Tübingen",
-   "country": "Almanya",
-   "deadline": "2026-11-24",
-   "topic": "Biyo",
-   "relevance": 2,
-   "matched": [
-    "omics"
-   ],
-   "langs": [
-    "Python",
-    "R",
-    "MATLAB"
-   ],
-   "foundAt": "2026-11-06",
-   "langsChecked": true,
-   "emails": [
-    "hannes.link@uni-tuebingen.de"
-   ],
-   "note": "Eşleşen: omics"
   },
   "nature-com-naturecareers-job-12865175-2-postdoctoral-research-fellows": {
    "id": "nature-com-naturecareers-job-12865175-2-postdoctoral-research-fellows",
@@ -3824,10 +3721,41 @@
     "jobs@irsicaixa.es"
    ],
    "note": "Eşleşen: bioinformatics, biomedical"
+  },
+  "nature-com-naturecareers-job-12867603-postdoctoral-researcher-in-computational-immunology-m-f-x": {
+   "id": "nature-com-naturecareers-job-12867603-postdoctoral-researcher-in-computational-immunology-m-f-x",
+   "title": "Postdoctoral Researcher in Computational Immunology (m/f/x)",
+   "url": "https://www.nature.com/naturecareers/job/12867603/postdoctoral-researcher-in-computational-immunology-m-f-x-/",
+   "source": "Nature Careers",
+   "institution": "Medical University of Vienna",
+   "country": "Avusturya",
+   "deadline": "2027-01-20",
+   "topic": "Biyo",
+   "relevance": 2,
+   "matched": [
+    "bioinformatics",
+    "computational biology",
+    "multi-omics",
+    "artificial intelligence",
+    "ai"
+   ],
+   "langs": [
+    "Python",
+    "R",
+    "Linux",
+    "Git"
+   ],
+   "foundAt": "2026-12-09",
+   "langsChecked": true,
+   "emails": [
+    "alberto.benazzo@meduniwien.ac.at"
+   ],
+   "note": "Eşleşen: bioinformatics, computational biology, multi-omics, artificial intelligence"
   }
  },
- "lastRun": "2026-12-08T16:35:34.711Z",
+ "lastRun": "2026-12-09T18:52:21.854Z",
  "log": [
+  "09/12 21:52  bot: 90 sayfa (72 açıldı, 18 açılmadı: AcademicPositions, Science Careers, EURAXESS, Quantiki), 3 aday, 1 yeni ilan, 0 eski ilan okundu, 4 süresi geçmiş ilan silindi, 31 sn",
   "08/12 19:35  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 6 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 18 sn",
   "07/12 19:53  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 7 aday, 4 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 17 sn",
   "07/12 01:45  bot: 90 sayfa (79 açıldı, 11 açılmadı: AcademicPositions, EURAXESS), 4 aday, 0 yeni ilan, 0 eski ilan okundu, 2 süresi geçmiş ilan silindi, 17 sn",
@@ -3886,23 +3814,23 @@
   "06/11 15:53  bot: 90 sayfa (63 açıldı, 27 açılmadı: AcademicPositions, Science Careers, EURAXESS), 7 aday, 3 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 16 sn",
   "06/11 00:57  bot: 90 sayfa (63 açıldı, 27 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 17 sn",
   "05/11 16:06  bot: 90 sayfa (63 açıldı, 27 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 18 sn",
-  "05/11 00:50  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Nature Careers ABD, Science Careers, EURAXESS), 6 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 28 sn",
-  "04/11 15:56  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Science Careers, EURAXESS, Nature Careers ABD), 6 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn"
+  "05/11 00:50  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Nature Careers ABD, Science Careers, EURAXESS), 6 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 28 sn"
  ],
  "repo": "SevdanurGENC/CENG-Postdoc-Radar",
- "lastAdded": 2,
+ "lastAdded": 1,
  "lastStats": {
   "pages": 90,
-  "ok": 73,
-  "fail": 17,
+  "ok": 72,
+  "fail": 18,
   "failedSources": [
    "AcademicPositions",
    "Science Careers",
-   "EURAXESS"
+   "EURAXESS",
+   "Quantiki"
   ],
-  "candidates": 6,
-  "added": 2,
+  "candidates": 3,
+  "added": 1,
   "backfilled": 0,
-  "seconds": 18
+  "seconds": 31
  }
 }
