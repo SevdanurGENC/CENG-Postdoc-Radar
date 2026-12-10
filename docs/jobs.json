@@ -278,28 +278,6 @@
    "emails": [],
    "note": "Eşleşen: bioinformatics, clinical data, biostatistics, machine learning"
   },
-  "nature-com-naturecareers-job-12863006-postdoctoral-associate-in-computational-biology": {
-   "id": "nature-com-naturecareers-job-12863006-postdoctoral-associate-in-computational-biology",
-   "title": "Postdoctoral Associate in Computational Biology",
-   "url": "https://www.nature.com/naturecareers/job/12863006/postdoctoral-associate-in-computational-biology/",
-   "source": "Nature Careers",
-   "institution": "Harvard T.H. Chan School of Public Health - Haber Lab",
-   "country": "ABD",
-   "deadline": "2026-11-25",
-   "topic": "Biyo",
-   "relevance": 3,
-   "matched": [
-    "computational biology",
-    "genomics",
-    "omics",
-    "machine learning"
-   ],
-   "langs": [],
-   "foundAt": "2026-10-29",
-   "langsChecked": true,
-   "emails": [],
-   "note": "Eşleşen: computational biology, genomics, omics, machine learning"
-  },
   "nature-com-naturecareers-job-12864661-postdoctoral-scholar-in-visual-system-neurobiology-and-multi-omics": {
    "id": "nature-com-naturecareers-job-12864661-postdoctoral-scholar-in-visual-system-neurobiology-and-multi-omics",
    "title": "Postdoctoral Scholar in Visual System Neurobiology & Multi-Omics",
@@ -1382,27 +1360,6 @@
     "moradi@sdu.dk"
    ],
    "note": "Eşleşen: quantum machine learning, quantum information, quantum programming, machine learning"
-  },
-  "euraxess-ec-europa-eu-jobs-479631": {
-   "id": "euraxess-ec-europa-eu-jobs-479631",
-   "title": "Research Associate – Quantifying the Effects of Polar Climate Change, 1 FTE, J.E. Cairnes School of Business and Economics, Univesity of Galway012036",
-   "url": "https://euraxess.ec.europa.eu/jobs/479631",
-   "source": "EURAXESS",
-   "institution": "University of Galway",
-   "country": "İrlanda",
-   "deadline": "2026-11-25",
-   "topic": "Biyo",
-   "relevance": 2,
-   "matched": [
-    "omics"
-   ],
-   "langs": [],
-   "foundAt": "2026-11-12",
-   "langsChecked": true,
-   "emails": [
-    "recruit@universityofgalway.ie"
-   ],
-   "note": "Eşleşen: omics"
   },
   "quantiki-org-position-2-years-postdoctoral-researcher-position-development-chiral-single-photon-sources-and": {
    "id": "quantiki-org-position-2-years-postdoctoral-researcher-position-development-chiral-single-photon-sources-and",
@@ -3751,10 +3708,55 @@
     "alberto.benazzo@meduniwien.ac.at"
    ],
    "note": "Eşleşen: bioinformatics, computational biology, multi-omics, artificial intelligence"
+  },
+  "nature-com-naturecareers-job-12867660-postdoctoral-research-position-in-computational-biology-LinkSource-PremiumListing": {
+   "id": "nature-com-naturecareers-job-12867660-postdoctoral-research-position-in-computational-biology-LinkSource-PremiumListing",
+   "title": "Postdoctoral Research Position in Computational Biology",
+   "url": "https://www.nature.com/naturecareers/job/12867660/postdoctoral-research-position-in-computational-biology-/?LinkSource=PremiumListing",
+   "source": "Nature Careers",
+   "institution": "The University of Texas Southwestern Medical Center (UT Southwestern Medical Center)",
+   "country": "ABD",
+   "deadline": "2027-03-10",
+   "topic": "Biyo",
+   "relevance": 3,
+   "matched": [
+    "computational biology",
+    "genomics",
+    "omics",
+    "machine learning"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-10",
+   "langsChecked": true,
+   "emails": [],
+   "note": "Eşleşen: computational biology, genomics, omics, machine learning"
+  },
+  "quantiki-org-position-quantum-sensing-experimental-nuclear-and-neutrino-physics-multiple-positions": {
+   "id": "quantiki-org-position-quantum-sensing-experimental-nuclear-and-neutrino-physics-multiple-positions",
+   "title": "Quantum Sensing for Experimental Nuclear and Neutrino Physics (Multiple Positions)",
+   "url": "https://www.quantiki.org/position/quantum-sensing-experimental-nuclear-and-neutrino-physics-multiple-positions",
+   "source": "Quantiki",
+   "institution": "",
+   "country": "Kanada",
+   "deadline": "2027-01-15",
+   "topic": "Kuantum",
+   "relevance": 1,
+   "matched": [
+    "quantum information",
+    "quantum technologies"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-10",
+   "langsChecked": true,
+   "emails": [
+    "qssp@queensu.ca"
+   ],
+   "note": "Eşleşen: quantum information, quantum technologies"
   }
  },
- "lastRun": "2026-12-09T18:52:21.854Z",
+ "lastRun": "2026-12-10T20:47:15.859Z",
  "log": [
+  "10/12 23:47  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 7 aday, 2 yeni ilan, 0 eski ilan okundu, 2 süresi geçmiş ilan silindi, 19 sn",
   "09/12 21:52  bot: 90 sayfa (72 açıldı, 18 açılmadı: AcademicPositions, Science Careers, EURAXESS, Quantiki), 3 aday, 1 yeni ilan, 0 eski ilan okundu, 4 süresi geçmiş ilan silindi, 31 sn",
   "08/12 19:35  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 6 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 18 sn",
   "07/12 19:53  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 7 aday, 4 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 17 sn",
@@ -3813,24 +3815,22 @@
   "07/11 00:27  bot: 90 sayfa (63 açıldı, 27 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 17 sn",
   "06/11 15:53  bot: 90 sayfa (63 açıldı, 27 açılmadı: AcademicPositions, Science Careers, EURAXESS), 7 aday, 3 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 16 sn",
   "06/11 00:57  bot: 90 sayfa (63 açıldı, 27 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 17 sn",
-  "05/11 16:06  bot: 90 sayfa (63 açıldı, 27 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 18 sn",
-  "05/11 00:50  bot: 90 sayfa (61 açıldı, 29 açılmadı: AcademicPositions, Nature Careers, Nature Careers ABD, Science Careers, EURAXESS), 6 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 28 sn"
+  "05/11 16:06  bot: 90 sayfa (63 açıldı, 27 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 18 sn"
  ],
  "repo": "SevdanurGENC/CENG-Postdoc-Radar",
- "lastAdded": 1,
+ "lastAdded": 2,
  "lastStats": {
   "pages": 90,
-  "ok": 72,
-  "fail": 18,
+  "ok": 73,
+  "fail": 17,
   "failedSources": [
    "AcademicPositions",
    "Science Careers",
-   "EURAXESS",
-   "Quantiki"
+   "EURAXESS"
   ],
-  "candidates": 3,
-  "added": 1,
+  "candidates": 7,
+  "added": 2,
   "backfilled": 0,
-  "seconds": 31
+  "seconds": 19
  }
 }
