@@ -88,19 +88,6 @@
    "note": "Geniş kapsamlı çağrı, sağlıkta ML projeleri olabilir.",
    "foundAt": "2026-10-24"
   },
-  "academicpositions-com-ad-kth-royal-institute-of-technology-2026-postdoc-in-large-language-model-inferencing-253294": {
-   "id": "academicpositions-com-ad-kth-royal-institute-of-technology-2026-postdoc-in-large-language-model-inferencing-253294",
-   "title": "Postdoc in Large Language Model inferencing",
-   "institution": "KTH Royal Institute of Technology",
-   "country": "İsveç",
-   "deadline": "2026-11-27",
-   "url": "https://academicpositions.com/ad/kth-royal-institute-of-technology/2026/postdoc-in-large-language-model-inferencing/253294",
-   "source": "AcademicPositions",
-   "topic": "ML",
-   "relevance": 2,
-   "note": "Büyük dil modellerinin verimli çalıştırılması.",
-   "foundAt": "2026-10-24"
-  },
   "academicpositions-com-ad-university-of-luxembourg-2026-postdoc-in-machine-learning-and-surrogate-modelling-244127": {
    "id": "academicpositions-com-ad-university-of-luxembourg-2026-postdoc-in-machine-learning-and-surrogate-modelling-244127",
    "title": "Postdoc in Machine Learning and Surrogate Modelling",
@@ -177,34 +164,6 @@
    "langsChecked": true,
    "emails": [],
    "note": "Eşleşen: bioinformatics, computational biology, genomics"
-  },
-  "nature-com-naturecareers-job-12865089-postdoctoral-researcher-in-biomedical-ai-and-federated-mlops": {
-   "id": "nature-com-naturecareers-job-12865089-postdoctoral-researcher-in-biomedical-ai-and-federated-mlops",
-   "title": "Postdoctoral researcher in Biomedical AI & Federated MLOps",
-   "url": "https://www.nature.com/naturecareers/job/12865089/postdoctoral-researcher-in-biomedical-ai-and-federated-mlops/",
-   "source": "Nature Careers",
-   "institution": "University of Luxembourg",
-   "country": "Lüksemburg",
-   "deadline": "2026-11-27",
-   "topic": "Biyo",
-   "relevance": 3,
-   "matched": [
-    "systems biology",
-    "biomedical",
-    "medical ai",
-    "ai"
-   ],
-   "langs": [
-    "Python",
-    "Docker",
-    "Kubernetes",
-    "Linux",
-    "Git"
-   ],
-   "foundAt": "2026-10-29",
-   "langsChecked": true,
-   "emails": [],
-   "note": "Eşleşen: systems biology, biomedical, medical ai, ai"
   },
   "nature-com-naturecareers-job-12865301-postdoctoral-research-fellow-biostatistics-machine-learning-hovestadt-lab": {
    "id": "nature-com-naturecareers-job-12865301-postdoctoral-research-fellow-biostatistics-machine-learning-hovestadt-lab",
@@ -539,53 +498,6 @@
    "langsChecked": true,
    "emails": [],
    "note": "Eşleşen: biostatistics, machine learning"
-  },
-  "nature-com-naturecareers-job-12865100-postdoctoral-researcher-in-ai-for-digital-forensics": {
-   "id": "nature-com-naturecareers-job-12865100-postdoctoral-researcher-in-ai-for-digital-forensics",
-   "title": "Postdoctoral Researcher in AI for Digital Forensics",
-   "url": "https://www.nature.com/naturecareers/job/12865100/postdoctoral-researcher-in-ai-for-digital-forensics/",
-   "source": "Nature Careers",
-   "institution": "University of Luxembourg",
-   "country": "Lüksemburg",
-   "deadline": "2026-11-27",
-   "topic": "ML",
-   "relevance": 2,
-   "matched": [
-    "machine learning",
-    "artificial intelligence",
-    "generative ai"
-   ],
-   "langs": [
-    "Linux"
-   ],
-   "foundAt": "2026-10-29",
-   "langsChecked": true,
-   "emails": [],
-   "note": "Eşleşen: machine learning, artificial intelligence, generative ai"
-  },
-  "urecareers-job-12866124-postdoctoral-researcher-1-year-initial-appointment-experimental-systems-neuroscience-of-positive": {
-   "id": "urecareers-job-12866124-postdoctoral-researcher-1-year-initial-appointment-experimental-systems-neuroscience-of-positive",
-   "title": "Postdoctoral Researcher (1-year-initial appointment) - Experimental Systems Neuroscience of Positive",
-   "url": "https://www.nature.com/naturecareers/job/12866124/postdoctoral-researcher-1-year-initial-appointment-experimental-systems-neuroscience-of-positive/",
-   "source": "Nature Careers",
-   "institution": "Zentralinstitut für Seelische Gesundheit",
-   "country": "Almanya",
-   "deadline": "2026-11-26",
-   "topic": "Nöro",
-   "relevance": 2,
-   "matched": [
-    "systems neuroscience"
-   ],
-   "langs": [
-    "Python",
-    "MATLAB"
-   ],
-   "foundAt": "2026-10-29",
-   "langsChecked": true,
-   "emails": [
-    "shimpei.ishiyama@zi-mannheim.de"
-   ],
-   "note": "Eşleşen: systems neuroscience"
   },
   "nature-com-naturecareers-job-12866113-postdoctoral-research-associate-radiology": {
    "id": "nature-com-naturecareers-job-12866113-postdoctoral-research-associate-radiology",
@@ -1725,30 +1637,6 @@
    "emails": [],
    "note": "Eşleşen: machine learning, foundation model"
   },
-  "aturecareers-job-12866124-postdoctoral-researcher-experimental-systems-neuroscience-of-positive-emotions-and-social-play": {
-   "id": "aturecareers-job-12866124-postdoctoral-researcher-experimental-systems-neuroscience-of-positive-emotions-and-social-play",
-   "title": "Postdoctoral Researcher - Experimental Systems Neuroscience of Positive Emotions and Social Play",
-   "url": "https://www.nature.com/naturecareers/job/12866124/postdoctoral-researcher-experimental-systems-neuroscience-of-positive-emotions-and-social-play/",
-   "source": "Nature Careers",
-   "institution": "Zentralinstitut für Seelische Gesundheit",
-   "country": "Almanya",
-   "deadline": "2026-11-26",
-   "topic": "Nöro",
-   "relevance": 2,
-   "matched": [
-    "systems neuroscience"
-   ],
-   "langs": [
-    "Python",
-    "MATLAB"
-   ],
-   "foundAt": "2026-11-16",
-   "langsChecked": true,
-   "emails": [
-    "shimpei.ishiyama@zi-mannheim.de"
-   ],
-   "note": "Eşleşen: systems neuroscience"
-  },
   "nature-com-naturecareers-job-12866730-postdoctoral-appointee-portable-sensing-systems-hybrid": {
    "id": "nature-com-naturecareers-job-12866730-postdoctoral-appointee-portable-sensing-systems-hybrid",
    "title": "Postdoctoral Appointee - Portable Sensing Systems, Hybrid",
@@ -1920,31 +1808,6 @@
     "liulili@umich.edu"
    ],
    "note": "Eşleşen: bioinformatics, genomics, omics"
-  },
-  "jobs-sciencecareers-org-job-680552-postdoctoral-associate-cancer-bioinformatics-biostatistics-and-multi-omics": {
-   "id": "jobs-sciencecareers-org-job-680552-postdoctoral-associate-cancer-bioinformatics-biostatistics-and-multi-omics",
-   "title": "Postdoctoral Associate - Cancer Bioinformatics, Biostatistics, and Multi-Omics",
-   "url": "https://jobs.sciencecareers.org/job/680552/postdoctoral-associate-cancer-bioinformatics-biostatistics-and-multi-omics/",
-   "source": "Science Careers",
-   "institution": "Baylor College of Medicine",
-   "country": "ABD",
-   "deadline": "2026-11-26",
-   "topic": "Biyo",
-   "relevance": 3,
-   "matched": [
-    "bioinformatics",
-    "computational biology",
-    "genomics"
-   ],
-   "langs": [
-    "Python",
-    "R",
-    "Linux"
-   ],
-   "foundAt": "2026-11-19",
-   "langsChecked": true,
-   "emails": [],
-   "note": "Eşleşen: bioinformatics, computational biology, genomics"
   },
   "-computational-biologist-postdoctoral-fellow-single-molecule-epigenomics-and-3d-genome-biology-LinkSource-PremiumListing": {
    "id": "-computational-biologist-postdoctoral-fellow-single-molecule-epigenomics-and-3d-genome-biology-LinkSource-PremiumListing",
@@ -2136,32 +1999,6 @@
    "langsChecked": true,
    "emails": [],
    "note": "Eşleşen: ai"
-  },
-  "jobs-sciencecareers-org-job-680982-postdoctoral-researcher-cardiovascular-id-226671": {
-   "id": "jobs-sciencecareers-org-job-680982-postdoctoral-researcher-cardiovascular-id-226671",
-   "title": "POSTDOCTORAL RESEARCHER (CARDIOVASCULAR) – ID# 226671",
-   "url": "https://jobs.sciencecareers.org/job/680982/postdoctoral-researcher-cardiovascular-id-226671/",
-   "source": "Science Careers",
-   "institution": "RCUH Human Resources",
-   "country": "ABD",
-   "deadline": "2026-11-27",
-   "topic": "Biyo",
-   "relevance": 2,
-   "matched": [
-    "bioinformatics",
-    "computational biology",
-    "genomics"
-   ],
-   "langs": [
-    "Python",
-    "R"
-   ],
-   "foundAt": "2026-11-22",
-   "langsChecked": true,
-   "emails": [
-    "rcuh_recruitment@rcuh.com"
-   ],
-   "note": "Eşleşen: bioinformatics, computational biology, genomics"
   },
   "quantiki-org-position-postdoctoral-position-quantum-information-theory-3": {
    "id": "quantiki-org-position-postdoctoral-position-quantum-information-theory-3",
@@ -3752,10 +3589,121 @@
     "qssp@queensu.ca"
    ],
    "note": "Eşleşen: quantum information, quantum technologies"
+  },
+  "stdoctoral-studies-in-bioinformatics-focusing-on-rna-biology-and-metabolic-disease-scholarship-LinkSource-PremiumListing": {
+   "id": "stdoctoral-studies-in-bioinformatics-focusing-on-rna-biology-and-metabolic-disease-scholarship-LinkSource-PremiumListing",
+   "title": "Postdoctoral studies in Bioinformatics focusing on RNA biology and metabolic disease (scholarship)",
+   "url": "https://www.nature.com/naturecareers/job/12867683/postdoctoral-studies-in-bioinformatics-focusing-on-rna-biology-and-metabolic-disease-scholarship-/?LinkSource=PremiumListing",
+   "source": "Nature Careers",
+   "institution": "Karolinska Institutet (KI)",
+   "country": "İsveç",
+   "deadline": "2027-02-09",
+   "topic": "Biyo",
+   "relevance": 3,
+   "matched": [
+    "bioinformatics",
+    "computational biology",
+    "multi-omics",
+    "deep learning"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-12",
+   "langsChecked": true,
+   "emails": [],
+   "note": "Eşleşen: bioinformatics, computational biology, multi-omics, deep learning"
+  },
+  "jobs-ac-uk-job-DTY218-research-associate-in-computational-biology-fixed-term": {
+   "id": "jobs-ac-uk-job-DTY218-research-associate-in-computational-biology-fixed-term",
+   "title": "Research Associate in Computational Biology (Fixed Term)",
+   "url": "https://www.jobs.ac.uk/job/DTY218/research-associate-in-computational-biology-fixed-term",
+   "source": "jobs.ac.uk",
+   "institution": "Gurdon Institute",
+   "country": "Birleşik Krallık",
+   "deadline": "2027-02-14",
+   "topic": "Biyo",
+   "relevance": 3,
+   "matched": [
+    "computational biology",
+    "genomics",
+    "omics",
+    "machine learning",
+    "generative ai"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-12",
+   "langsChecked": true,
+   "emails": [],
+   "note": "Eşleşen: computational biology, genomics, omics, machine learning"
+  },
+  "quantiki-org-position-postdoc-position-mathematical-aspects-bosonic-quantum-information-institut-polytechnique-de": {
+   "id": "quantiki-org-position-postdoc-position-mathematical-aspects-bosonic-quantum-information-institut-polytechnique-de",
+   "title": "Postdoc position on mathematical aspects of bosonic quantum information at Institut Polytechnique de Paris",
+   "url": "https://www.quantiki.org/position/postdoc-position-mathematical-aspects-bosonic-quantum-information-institut-polytechnique-de",
+   "source": "Quantiki",
+   "institution": "Institut Polytechnique de Paris",
+   "country": "Fransa",
+   "deadline": "2027-01-31",
+   "topic": "Kuantum",
+   "relevance": 2,
+   "matched": [
+    "quantum information",
+    "quantum technologies"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-12",
+   "langsChecked": true,
+   "emails": [
+    "mgj.quantum@proton.me"
+   ],
+   "note": "Eşleşen: quantum information, quantum technologies"
+  },
+  "jobs-ac-uk-job-DTY295-senior-research-fellow-in-functional-genomics-and-sepsis-biology": {
+   "id": "jobs-ac-uk-job-DTY295-senior-research-fellow-in-functional-genomics-and-sepsis-biology",
+   "title": "Senior Research Fellow in Functional Genomics and Sepsis Biology",
+   "url": "https://www.jobs.ac.uk/job/DTY295/senior-research-fellow-in-functional-genomics-and-sepsis-biology",
+   "source": "jobs.ac.uk",
+   "institution": "Immunology & Microbial Sci School Office",
+   "country": "Birleşik Krallık",
+   "deadline": "2027-01-18",
+   "topic": "Biyo",
+   "relevance": 2,
+   "matched": [
+    "genomics",
+    "omics",
+    "single-cell"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-12",
+   "langsChecked": true,
+   "emails": [],
+   "note": "Eşleşen: genomics, omics, single-cell"
+  },
+  "euraxess-ec-europa-eu-jobs-487013": {
+   "id": "euraxess-ec-europa-eu-jobs-487013",
+   "title": "Post-Doctoral Researcher - Department of Economics",
+   "url": "https://euraxess.ec.europa.eu/jobs/487013",
+   "source": "EURAXESS",
+   "institution": "University College Cork",
+   "country": "İrlanda",
+   "deadline": "2027-01-08",
+   "topic": "Biyo",
+   "relevance": 2,
+   "matched": [
+    "omics"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-12",
+   "langsChecked": true,
+   "emails": [
+    "b.power@ucc.ie",
+    "hrresearchqueries@ucc.ie"
+   ],
+   "note": "Eşleşen: omics"
   }
  },
- "lastRun": "2026-12-10T20:47:15.859Z",
+ "lastRun": "2026-12-11T21:54:10.870Z",
  "log": [
+  "12/12 00:54  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 10 aday, 5 yeni ilan, 0 eski ilan okundu, 7 süresi geçmiş ilan silindi, 24 sn",
   "10/12 23:47  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 7 aday, 2 yeni ilan, 0 eski ilan okundu, 2 süresi geçmiş ilan silindi, 19 sn",
   "09/12 21:52  bot: 90 sayfa (72 açıldı, 18 açılmadı: AcademicPositions, Science Careers, EURAXESS, Quantiki), 3 aday, 1 yeni ilan, 0 eski ilan okundu, 4 süresi geçmiş ilan silindi, 31 sn",
   "08/12 19:35  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 6 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 18 sn",
@@ -3814,11 +3762,10 @@
   "07/11 14:40  bot: 90 sayfa (63 açıldı, 27 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 15 sn",
   "07/11 00:27  bot: 90 sayfa (63 açıldı, 27 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 17 sn",
   "06/11 15:53  bot: 90 sayfa (63 açıldı, 27 açılmadı: AcademicPositions, Science Careers, EURAXESS), 7 aday, 3 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 16 sn",
-  "06/11 00:57  bot: 90 sayfa (63 açıldı, 27 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 17 sn",
-  "05/11 16:06  bot: 90 sayfa (63 açıldı, 27 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 18 sn"
+  "06/11 00:57  bot: 90 sayfa (63 açıldı, 27 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 17 sn"
  ],
  "repo": "SevdanurGENC/CENG-Postdoc-Radar",
- "lastAdded": 2,
+ "lastAdded": 5,
  "lastStats": {
   "pages": 90,
   "ok": 73,
@@ -3828,9 +3775,9 @@
    "Science Careers",
    "EURAXESS"
   ],
-  "candidates": 7,
-  "added": 2,
+  "candidates": 10,
+  "added": 5,
   "backfilled": 0,
-  "seconds": 19
+  "seconds": 24
  }
 }
