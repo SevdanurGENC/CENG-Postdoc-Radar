@@ -75,19 +75,6 @@
    "note": "Biyomedikal yapay zekâ, Tıp Fakültesi deneyimin artı.",
    "foundAt": "2026-10-24"
   },
-  "ad-linkoping-university-2026-eight-postdoctoral-positions-in-medicine-and-health-sciences-at-link-ping-university-254307": {
-   "id": "ad-linkoping-university-2026-eight-postdoctoral-positions-in-medicine-and-health-sciences-at-link-ping-university-254307",
-   "title": "Eight Postdoctoral Positions in Medicine and Health Sciences",
-   "institution": "Linköping University",
-   "country": "İsveç",
-   "deadline": "2026-11-30",
-   "url": "https://academicpositions.com/ad/linkoping-university/2026/eight-postdoctoral-positions-in-medicine-and-health-sciences-at-link-ping-university/254307",
-   "source": "AcademicPositions",
-   "topic": "Biyo",
-   "relevance": 1,
-   "note": "Geniş kapsamlı çağrı, sağlıkta ML projeleri olabilir.",
-   "foundAt": "2026-10-24"
-  },
   "academicpositions-com-ad-university-of-luxembourg-2026-postdoc-in-machine-learning-and-surrogate-modelling-244127": {
    "id": "academicpositions-com-ad-university-of-luxembourg-2026-postdoc-in-machine-learning-and-surrogate-modelling-244127",
    "title": "Postdoc in Machine Learning and Surrogate Modelling",
@@ -587,25 +574,6 @@
    ],
    "note": "Eşleşen: computational biology, genomics, omics"
   },
-  "nature-com-naturecareers-job-12865256-postdoctoral-scientist-walther-lab": {
-   "id": "nature-com-naturecareers-job-12865256-postdoctoral-scientist-walther-lab",
-   "title": "Postdoctoral Scientist - Walther Lab",
-   "url": "https://www.nature.com/naturecareers/job/12865256/postdoctoral-scientist-walther-lab/",
-   "source": "Nature Careers ABD",
-   "institution": "Howard Hughes Medical Institute (HHMI)",
-   "country": "ABD",
-   "deadline": "2026-11-30",
-   "topic": "Biyo",
-   "relevance": 2,
-   "matched": [
-    "biomedical"
-   ],
-   "langs": [],
-   "foundAt": "2026-10-29",
-   "langsChecked": true,
-   "emails": [],
-   "note": "Eşleşen: biomedical"
-  },
   "lists-cnsorg-org-hyperkitty-list-comp-neuro-lists-cnsorg-org-thread-UF6SP7NM2RDHAAYXH65NZKGHTATSKNL3": {
    "id": "lists-cnsorg-org-hyperkitty-list-comp-neuro-lists-cnsorg-org-thread-UF6SP7NM2RDHAAYXH65NZKGHTATSKNL3",
    "title": "Postdoctoral contract at Instituto de Neurociencias (Alicante, Spain) - up to 2 years",
@@ -682,23 +650,6 @@
     "ccanav@lsuhsc.edu",
     "comp-neuro@lists.cnsorg.org-KWX2VN3YMBJPVLVWDYD3FEVEMCHYSTPB.mbox.gz"
    ]
-  },
-  "quantiki-org-position-experimental-researcher-diamond-quantum-science": {
-   "id": "quantiki-org-position-experimental-researcher-diamond-quantum-science",
-   "title": "Experimental Researcher in Diamond Quantum Science",
-   "url": "https://www.quantiki.org/position/experimental-researcher-diamond-quantum-science",
-   "source": "Quantiki",
-   "institution": "",
-   "country": "",
-   "deadline": "2026-11-30",
-   "topic": "Kuantum",
-   "relevance": 1,
-   "matched": [],
-   "langs": [],
-   "foundAt": "2026-10-29",
-   "note": "",
-   "langsChecked": true,
-   "emails": []
   },
   "quantiki-org-position-postdoctoral-and-phd-opportunities-quantum-information-theory-university-brescia-italy": {
    "id": "quantiki-org-position-postdoctoral-and-phd-opportunities-quantum-information-theory-university-brescia-italy",
@@ -892,35 +843,6 @@
    "langsChecked": true,
    "emails": [],
    "note": "Eşleşen: bioinformatics, computational biology, genomics"
-  },
-  "nature-com-naturecareers-job-12865175-2-postdoctoral-research-fellows": {
-   "id": "nature-com-naturecareers-job-12865175-2-postdoctoral-research-fellows",
-   "title": "2 Postdoctoral Research Fellows",
-   "url": "https://www.nature.com/naturecareers/job/12865175/2-postdoctoral-research-fellows-/",
-   "source": "Nature Careers ABD",
-   "institution": "Cleveland Clinic",
-   "country": "ABD",
-   "deadline": "2026-11-29",
-   "topic": "Kuantum",
-   "relevance": 2,
-   "matched": [
-    "genomics",
-    "multi-omics",
-    "omics",
-    "artificial intelligence"
-   ],
-   "langs": [
-    "Python",
-    "R",
-    "C++",
-    "Java"
-   ],
-   "foundAt": "2026-11-06",
-   "langsChecked": true,
-   "emails": [
-    "MARTINW3@ccf.org"
-   ],
-   "note": "Eşleşen: genomics, multi-omics, omics, artificial intelligence"
   },
   "lists-cnsorg-org-hyperkitty-list-comp-neuro-lists-cnsorg-org-thread-TTVPWJUBURHZVNBRDRJQ7DK52I4BDXVU": {
    "id": "lists-cnsorg-org-hyperkitty-list-comp-neuro-lists-cnsorg-org-thread-TTVPWJUBURHZVNBRDRJQ7DK52I4BDXVU",
@@ -1272,50 +1194,6 @@
     "moradi@sdu.dk"
    ],
    "note": "Eşleşen: quantum machine learning, quantum information, quantum programming, machine learning"
-  },
-  "quantiki-org-position-2-years-postdoctoral-researcher-position-development-chiral-single-photon-sources-and": {
-   "id": "quantiki-org-position-2-years-postdoctoral-researcher-position-development-chiral-single-photon-sources-and",
-   "title": "2-years postdoctoral researcher position on development of chiral single-photon sources and integrated quantum-photonic chips",
-   "url": "https://www.quantiki.org/position/2-years-postdoctoral-researcher-position-development-chiral-single-photon-sources-and",
-   "source": "Quantiki",
-   "institution": "",
-   "country": "",
-   "deadline": "2026-11-30",
-   "topic": "Kuantum",
-   "relevance": 1,
-   "matched": [
-    "quantum information",
-    "quantum technologies"
-   ],
-   "langs": [],
-   "foundAt": "2026-11-12",
-   "langsChecked": true,
-   "emails": [
-    "jobs.cfm@ehu.eus"
-   ],
-   "note": "Eşleşen: quantum information, quantum technologies"
-  },
-  "quantiki-org-position-chiral-single-photon-sources-and-integrated-quantum-photonic-chips": {
-   "id": "quantiki-org-position-chiral-single-photon-sources-and-integrated-quantum-photonic-chips",
-   "title": "Chiral single-photon sources and integrated quantum-photonic chips",
-   "url": "https://www.quantiki.org/position/chiral-single-photon-sources-and-integrated-quantum-photonic-chips",
-   "source": "Quantiki",
-   "institution": "",
-   "country": "",
-   "deadline": "2026-11-30",
-   "topic": "Kuantum",
-   "relevance": 1,
-   "matched": [
-    "quantum information",
-    "quantum technologies"
-   ],
-   "langs": [],
-   "foundAt": "2026-11-12",
-   "langsChecked": true,
-   "emails": [
-    "jobs.cfm@ehu.eus"
-   ],
-   "note": "Eşleşen: quantum information, quantum technologies"
   },
   "lists-cnsorg-org-hyperkitty-list-comp-neuro-lists-cnsorg-org-thread-TZN3IH6KZ3CU22LJ3L73ODWWWAHZ6DTZ": {
    "id": "lists-cnsorg-org-hyperkitty-list-comp-neuro-lists-cnsorg-org-thread-TZN3IH6KZ3CU22LJ3L73ODWWWAHZ6DTZ",
@@ -3764,10 +3642,76 @@
     "jo.mentens@kuleuven.be"
    ],
    "note": "Eşleşen: omics"
+  },
+  "nature-com-naturecareers-job-12867731-postdoctoral-position-in-the-cultural-evolution-of-cinema": {
+   "id": "nature-com-naturecareers-job-12867731-postdoctoral-position-in-the-cultural-evolution-of-cinema",
+   "title": "Postdoctoral Position in the Cultural Evolution of Cinema",
+   "url": "https://www.nature.com/naturecareers/job/12867731/postdoctoral-position-in-the-cultural-evolution-of-cinema/",
+   "source": "Nature Careers",
+   "institution": "Max Planck Institute for Empirical Aesthetics (MPIEA)",
+   "country": "Almanya",
+   "deadline": "2027-01-20",
+   "topic": "ML",
+   "relevance": 2,
+   "matched": [
+    "machine learning",
+    "data science"
+   ],
+   "langs": [
+    "Python",
+    "R"
+   ],
+   "foundAt": "2026-12-15",
+   "langsChecked": true,
+   "emails": [
+    "job@ae.mpg.de"
+   ],
+   "note": "Eşleşen: machine learning, data science"
+  },
+  "nature-com-naturecareers-job-12867717-postdoctoral-research-associate-biostatistics": {
+   "id": "nature-com-naturecareers-job-12867717-postdoctoral-research-associate-biostatistics",
+   "title": "Postdoctoral Research Associate - Biostatistics",
+   "url": "https://www.nature.com/naturecareers/job/12867717/postdoctoral-research-associate-biostatistics/",
+   "source": "Nature Careers",
+   "institution": "St Jude Children's Research Hospital",
+   "country": "ABD",
+   "deadline": "2027-02-12",
+   "topic": "Biyo",
+   "relevance": 3,
+   "matched": [
+    "biostatistics",
+    "machine learning"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-15",
+   "langsChecked": true,
+   "emails": [],
+   "note": "Eşleşen: biostatistics, machine learning"
+  },
+  "careercenter-cra-org-job-teaching-and-research-fellows-for-innovative-human-centered-ai-hamilton-new-york-2657": {
+   "id": "careercenter-cra-org-job-teaching-and-research-fellows-for-innovative-human-centered-ai-hamilton-new-york-2657",
+   "title": "Teaching and Research Fellows for Innovative & Human-Centered AI",
+   "url": "https://careercenter.cra.org/job/teaching-and-research-fellows-for-innovative-human-centered-ai-hamilton-new-york-2657",
+   "source": "CRA Career Center",
+   "institution": "Colgate University",
+   "country": "ABD",
+   "deadline": "2027-03-14",
+   "topic": "ML",
+   "relevance": 2,
+   "matched": [
+    "artificial intelligence",
+    "ai"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-15",
+   "langsChecked": true,
+   "emails": [],
+   "note": "Eşleşen: artificial intelligence, ai"
   }
  },
- "lastRun": "2026-12-13T19:52:02.331Z",
+ "lastRun": "2026-12-14T22:23:17.089Z",
  "log": [
+  "15/12 01:23  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 8 aday, 3 yeni ilan, 0 eski ilan okundu, 6 süresi geçmiş ilan silindi, 21 sn",
   "13/12 22:52  bot: 90 sayfa (72 açıldı, 18 açılmadı: AcademicPositions, Science Careers, EURAXESS, Quantiki), 5 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 30 sn",
   "12/12 23:39  bot: 90 sayfa (71 açıldı, 19 açılmadı: AcademicPositions, AcademicTransfer, Science Careers, EURAXESS), 6 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 22 sn",
   "12/12 00:54  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 10 aday, 5 yeni ilan, 0 eski ilan okundu, 7 süresi geçmiş ilan silindi, 24 sn",
@@ -3826,24 +3770,22 @@
   "08/11 23:25  bot: 90 sayfa (63 açıldı, 27 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 40 sn",
   "08/11 14:53  bot: 90 sayfa (63 açıldı, 27 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 12 sn",
   "07/11 23:11  bot: 90 sayfa (63 açıldı, 27 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 16 sn",
-  "07/11 14:40  bot: 90 sayfa (63 açıldı, 27 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 15 sn",
-  "07/11 00:27  bot: 90 sayfa (63 açıldı, 27 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 17 sn"
+  "07/11 14:40  bot: 90 sayfa (63 açıldı, 27 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 15 sn"
  ],
  "repo": "SevdanurGENC/CENG-Postdoc-Radar",
- "lastAdded": 2,
+ "lastAdded": 3,
  "lastStats": {
   "pages": 90,
-  "ok": 72,
-  "fail": 18,
+  "ok": 73,
+  "fail": 17,
   "failedSources": [
    "AcademicPositions",
    "Science Careers",
-   "EURAXESS",
-   "Quantiki"
+   "EURAXESS"
   ],
-  "candidates": 5,
-  "added": 2,
+  "candidates": 8,
+  "added": 3,
   "backfilled": 0,
-  "seconds": 30
+  "seconds": 21
  }
 }
