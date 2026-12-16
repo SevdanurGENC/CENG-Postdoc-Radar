@@ -3497,10 +3497,139 @@
    "langsChecked": true,
    "emails": [],
    "note": "Eşleşen: artificial intelligence, ai"
+  },
+  "nature-com-naturecareers-job-12867810-postdoctoral-researcher-in-nlp-hci-for-software-engineering": {
+   "id": "nature-com-naturecareers-job-12867810-postdoctoral-researcher-in-nlp-hci-for-software-engineering",
+   "title": "Postdoctoral Researcher in NLP/HCI for Software Engineering",
+   "url": "https://www.nature.com/naturecareers/job/12867810/postdoctoral-researcher-in-nlp-hci-for-software-engineering-/",
+   "source": "Nature Careers",
+   "institution": "University of Luxembourg",
+   "country": "Lüksemburg",
+   "deadline": "2027-02-14",
+   "topic": "Yazılım",
+   "relevance": 3,
+   "matched": [
+    "software testing",
+    "software engineering",
+    "program analysis",
+    "artificial intelligence",
+    "natural language processing"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-16",
+   "langsChecked": true,
+   "emails": [],
+   "note": "Eşleşen: software testing, software engineering, program analysis, artificial intelligence"
+  },
+  "nature-com-naturecareers-job-12867805-phd-student-postdoc-all-genders-computational-biology-LinkSource-PremiumListing": {
+   "id": "nature-com-naturecareers-job-12867805-phd-student-postdoc-all-genders-computational-biology-LinkSource-PremiumListing",
+   "title": "PhD Student / Postdoc (all genders) - Computational Biology",
+   "url": "https://www.nature.com/naturecareers/job/12867805/-phd-student-postdoc-all-genders-computational-biology/?LinkSource=PremiumListing",
+   "source": "Nature Careers",
+   "institution": "JOB AD PARTNER jobvertising crossmedia GmbH",
+   "country": "Almanya",
+   "deadline": "2027-02-14",
+   "topic": "Biyo",
+   "relevance": 3,
+   "matched": [
+    "computational biology"
+   ],
+   "langs": [
+    "Python",
+    "R"
+   ],
+   "foundAt": "2026-12-16",
+   "langsChecked": true,
+   "emails": [
+    "j.tintelnot@uke.de"
+   ],
+   "note": "Eşleşen: computational biology"
+  },
+  "quantiki-org-position-postdoc-quantum-computing-software": {
+   "id": "quantiki-org-position-postdoc-quantum-computing-software",
+   "title": "Postdoc in Quantum Computing Software",
+   "url": "https://www.quantiki.org/position/postdoc-quantum-computing-software",
+   "source": "Quantiki",
+   "institution": "",
+   "country": "Almanya",
+   "deadline": "2027-01-07",
+   "topic": "Kuantum",
+   "relevance": 3,
+   "matched": [
+    "quantum computing",
+    "quantum algorithm",
+    "quantum software"
+   ],
+   "langs": [
+    "Python",
+    "C++"
+   ],
+   "foundAt": "2026-12-16",
+   "langsChecked": true,
+   "emails": [
+    "robert.wille@tum.de",
+    "damian.rovara@tum.de"
+   ],
+   "note": "Eşleşen: quantum computing, quantum algorithm, quantum software"
+  },
+  "lists-cnsorg-org-hyperkitty-list-comp-neuro-lists-cnsorg-org-thread-CIQK46K6FEQPZVR43K6BQBAJVQL5KEFG": {
+   "id": "lists-cnsorg-org-hyperkitty-list-comp-neuro-lists-cnsorg-org-thread-CIQK46K6FEQPZVR43K6BQBAJVQL5KEFG",
+   "title": "Postdoc / Junior Group Leader in Machine Learning for Brain Health (Brain Foundation Models, Generative and Agentic AI) at Hertie AI, University of Tübingen",
+   "url": "https://lists.cnsorg.org/hyperkitty/list/comp-neuro@lists.cnsorg.org/thread/CIQK46K6FEQPZVR43K6BQBAJVQL5KEFG/",
+   "source": "comp-neuro listesi",
+   "institution": "",
+   "country": "Almanya",
+   "deadline": null,
+   "topic": "Nöro",
+   "relevance": 3,
+   "matched": [
+    "eeg",
+    "fmri",
+    "neuroimaging",
+    "machine learning",
+    "deep learning"
+   ],
+   "langs": [
+    "PyTorch",
+    "JAX"
+   ],
+   "foundAt": "2026-12-16",
+   "langsChecked": true,
+   "emails": [
+    "comp-neuro@lists.cnsorg.org",
+    "hertieai@medizin.uni-tuebingen.de",
+    "comp-neuro@lists.cnsorg.org-CIQK46K6FEQPZVR43K6BQBAJVQL5KEFG.mbox.gz"
+   ],
+   "note": "Eşleşen: eeg, fmri, neuroimaging, machine learning"
+  },
+  "lists-cnsorg-org-hyperkitty-list-comp-neuro-lists-cnsorg-org-thread-O2TMD37XFJS65BVXQ3UATBLD6E5DKUJ7": {
+   "id": "lists-cnsorg-org-hyperkitty-list-comp-neuro-lists-cnsorg-org-thread-O2TMD37XFJS65BVXQ3UATBLD6E5DKUJ7",
+   "title": "Fwd: Postdoctoral opportunity in systems neuroscience at Salk",
+   "url": "https://lists.cnsorg.org/hyperkitty/list/comp-neuro@lists.cnsorg.org/thread/O2TMD37XFJS65BVXQ3UATBLD6E5DKUJ7/",
+   "source": "comp-neuro listesi",
+   "institution": "",
+   "country": "ABD",
+   "deadline": null,
+   "topic": "Nöro",
+   "relevance": 2,
+   "matched": [
+    "systems neuroscience"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-16",
+   "langsChecked": true,
+   "emails": [
+    "comp-neuro@lists.cnsorg.org",
+    "reynolds@salk.edu",
+    "msaldana@salk.edu",
+    "comp-neuro@lists.cnsorg.org-O2TMD37XFJS65BVXQ3UATBLD6E5DKUJ7.mbox.gz"
+   ],
+   "note": "Eşleşen: systems neuroscience"
   }
  },
- "lastRun": "2026-12-16T01:04:15.003Z",
+ "lastRun": "2026-12-16T15:56:11.038Z",
  "log": [
+  "16/12 18:56  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 10 aday, 5 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 31 sn",
   "16/12 04:04  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 0 yeni ilan, 0 eski ilan okundu, 9 süresi geçmiş ilan silindi, 28 sn",
   "15/12 01:23  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 8 aday, 3 yeni ilan, 0 eski ilan okundu, 6 süresi geçmiş ilan silindi, 21 sn",
   "13/12 22:52  bot: 90 sayfa (72 açıldı, 18 açılmadı: AcademicPositions, Science Careers, EURAXESS, Quantiki), 5 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 30 sn",
@@ -3559,11 +3688,10 @@
   "10/11 03:12  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 6 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 14 sn",
   "09/11 16:49  bot: 90 sayfa (62 açıldı, 28 açılmadı: AcademicPositions, AcademicTransfer, Science Careers, EURAXESS), 5 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 18 sn",
   "08/11 23:25  bot: 90 sayfa (63 açıldı, 27 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 40 sn",
-  "08/11 14:53  bot: 90 sayfa (63 açıldı, 27 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 12 sn",
-  "07/11 23:11  bot: 90 sayfa (63 açıldı, 27 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 16 sn"
+  "08/11 14:53  bot: 90 sayfa (63 açıldı, 27 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 12 sn"
  ],
  "repo": "SevdanurGENC/CENG-Postdoc-Radar",
- "lastAdded": 0,
+ "lastAdded": 5,
  "lastStats": {
   "pages": 90,
   "ok": 73,
@@ -3573,9 +3701,9 @@
    "Science Careers",
    "EURAXESS"
   ],
-  "candidates": 5,
-  "added": 0,
+  "candidates": 10,
+  "added": 5,
   "backfilled": 0,
-  "seconds": 28
+  "seconds": 31
  }
 }
