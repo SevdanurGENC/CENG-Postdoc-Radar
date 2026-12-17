@@ -3676,10 +3676,56 @@
     "hertieai@medizin.uni-tuebingen.de"
    ],
    "note": "Eşleşen: eeg, fmri, machine learning, foundation model"
+  },
+  "nature-com-naturecareers-job-12867868-postdoc-in-computational-social-science-and-data-science": {
+   "id": "nature-com-naturecareers-job-12867868-postdoc-in-computational-social-science-and-data-science",
+   "title": "Postdoc in Computational Social Science & Data Science",
+   "url": "https://www.nature.com/naturecareers/job/12867868/postdoc-in-computational-social-science-and-data-science-/",
+   "source": "Nature Careers",
+   "institution": "University of Luxembourg",
+   "country": "Lüksemburg",
+   "deadline": "2027-02-15",
+   "topic": "ML",
+   "relevance": 2,
+   "matched": [
+    "machine learning",
+    "natural language processing",
+    "data science"
+   ],
+   "langs": [
+    "Python",
+    "SQL"
+   ],
+   "foundAt": "2026-12-17",
+   "langsChecked": true,
+   "emails": [],
+   "note": "Eşleşen: machine learning, natural language processing, data science"
+  },
+  "euraxess-ec-europa-eu-jobs-488353": {
+   "id": "euraxess-ec-europa-eu-jobs-488353",
+   "title": "2026-M Postdoctoral Scholar",
+   "url": "https://euraxess.ec.europa.eu/jobs/488353",
+   "source": "EURAXESS",
+   "institution": "EURAXESS",
+   "country": "İspanya",
+   "deadline": "2027-01-15",
+   "topic": "Biyo",
+   "relevance": 2,
+   "matched": [
+    "omics"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-17",
+   "langsChecked": true,
+   "emails": [
+    "jobs@cemfi.es"
+   ],
+   "note": "Eşleşen: omics"
   }
  },
- "lastRun": "2026-12-17T11:37:32.286Z",
+ "lastRun": "2026-12-17T20:31:37.221Z",
  "log": [
+  "17/12 23:31  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 7 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 19 sn",
   "17/12 14:37  bot: 90 sayfa (72 açıldı, 18 açılmadı: AcademicPositions, Science Careers, EURAXESS, Quantiki), 4 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 35 sn",
   "17/12 02:01  bot: 90 sayfa (79 açıldı, 11 açılmadı: AcademicPositions, EURAXESS), 7 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 19 sn",
   "16/12 18:56  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 10 aday, 5 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 31 sn",
@@ -3738,24 +3784,22 @@
   "11/11 15:39  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 9 aday, 5 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 15 sn",
   "11/11 00:47  bot: 90 sayfa (72 açıldı, 18 açılmadı: AcademicPositions, Quantiki, Science Careers, EURAXESS), 3 aday, 0 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 18 sn",
   "10/11 16:25  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 7 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 19 sn",
-  "10/11 03:12  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 6 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 14 sn",
-  "09/11 16:49  bot: 90 sayfa (62 açıldı, 28 açılmadı: AcademicPositions, AcademicTransfer, Science Careers, EURAXESS), 5 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 18 sn"
+  "10/11 03:12  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 6 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 14 sn"
  ],
  "repo": "SevdanurGENC/CENG-Postdoc-Radar",
- "lastAdded": 1,
+ "lastAdded": 2,
  "lastStats": {
   "pages": 90,
-  "ok": 72,
-  "fail": 18,
+  "ok": 73,
+  "fail": 17,
   "failedSources": [
    "AcademicPositions",
    "Science Careers",
-   "EURAXESS",
-   "Quantiki"
+   "EURAXESS"
   ],
-  "candidates": 4,
-  "added": 1,
+  "candidates": 7,
+  "added": 2,
   "backfilled": 0,
-  "seconds": 35
+  "seconds": 19
  }
 }
