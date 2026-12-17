@@ -3652,10 +3652,35 @@
     "damian.rovara@tum.de"
    ],
    "note": "Eşleşen: quantum computing, quantum algorithm, quantum software"
+  },
+  "jobs-medizin-uni-tuebingen-de-Job-8217-Junior-group-leaders-PostDocs": {
+   "id": "jobs-medizin-uni-tuebingen-de-Job-8217-Junior-group-leaders-PostDocs",
+   "title": "Postdoc / Junior Group Leader in Machine Learning for Brain Health (Brain Foundation Models, Generative and Agentic AI)",
+   "url": "https://jobs.medizin.uni-tuebingen.de/Job/8217/Junior-group-leaders---PostDocs",
+   "source": "Bernstein Network",
+   "institution": "Hertie Institute for AI in Brain Health / University of Tübingen",
+   "country": "Almanya",
+   "deadline": null,
+   "topic": "Nöro",
+   "relevance": 3,
+   "matched": [
+    "eeg",
+    "fmri",
+    "machine learning",
+    "foundation model"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-17",
+   "langsChecked": true,
+   "emails": [
+    "hertieai@medizin.uni-tuebingen.de"
+   ],
+   "note": "Eşleşen: eeg, fmri, machine learning, foundation model"
   }
  },
- "lastRun": "2026-12-16T23:01:05.308Z",
+ "lastRun": "2026-12-17T11:37:32.286Z",
  "log": [
+  "17/12 14:37  bot: 90 sayfa (72 açıldı, 18 açılmadı: AcademicPositions, Science Careers, EURAXESS, Quantiki), 4 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 35 sn",
   "17/12 02:01  bot: 90 sayfa (79 açıldı, 11 açılmadı: AcademicPositions, EURAXESS), 7 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 19 sn",
   "16/12 18:56  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 10 aday, 5 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 31 sn",
   "16/12 04:04  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 0 yeni ilan, 0 eski ilan okundu, 9 süresi geçmiş ilan silindi, 28 sn",
@@ -3714,22 +3739,23 @@
   "11/11 00:47  bot: 90 sayfa (72 açıldı, 18 açılmadı: AcademicPositions, Quantiki, Science Careers, EURAXESS), 3 aday, 0 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 18 sn",
   "10/11 16:25  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 7 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 19 sn",
   "10/11 03:12  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 6 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 14 sn",
-  "09/11 16:49  bot: 90 sayfa (62 açıldı, 28 açılmadı: AcademicPositions, AcademicTransfer, Science Careers, EURAXESS), 5 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 18 sn",
-  "08/11 23:25  bot: 90 sayfa (63 açıldı, 27 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 40 sn"
+  "09/11 16:49  bot: 90 sayfa (62 açıldı, 28 açılmadı: AcademicPositions, AcademicTransfer, Science Careers, EURAXESS), 5 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 18 sn"
  ],
  "repo": "SevdanurGENC/CENG-Postdoc-Radar",
  "lastAdded": 1,
  "lastStats": {
   "pages": 90,
-  "ok": 79,
-  "fail": 11,
+  "ok": 72,
+  "fail": 18,
   "failedSources": [
    "AcademicPositions",
-   "EURAXESS"
+   "Science Careers",
+   "EURAXESS",
+   "Quantiki"
   ],
-  "candidates": 7,
+  "candidates": 4,
   "added": 1,
   "backfilled": 0,
-  "seconds": 19
+  "seconds": 35
  }
 }
