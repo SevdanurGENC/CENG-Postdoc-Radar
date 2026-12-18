@@ -3721,10 +3721,65 @@
     "jobs@cemfi.es"
    ],
    "note": "Eşleşen: omics"
+  },
+  "nature-com-naturecareers-job-12866855-postdoctoral-fellow-all-genders": {
+   "id": "nature-com-naturecareers-job-12866855-postdoctoral-fellow-all-genders",
+   "title": "Postdoctoral Fellow (all genders)",
+   "url": "https://www.nature.com/naturecareers/job/12866855/postdoctoral-fellow-all-genders-/",
+   "source": "Nature Careers",
+   "institution": "AITHYRA GmbH - Research Institute for Biomedical Artificial Intelligence of the Austrian Academy of Sciences",
+   "country": "Avusturya",
+   "deadline": "2026-12-31",
+   "topic": "Biyo",
+   "relevance": 2,
+   "matched": [
+    "bioinformatics",
+    "genomics",
+    "omics",
+    "ai"
+   ],
+   "langs": [
+    "Python",
+    "R"
+   ],
+   "foundAt": "2026-12-18",
+   "langsChecked": true,
+   "emails": [
+    "recruitment@aithyra.ac.at",
+    "recruitment@aithyra.at"
+   ],
+   "note": "Eşleşen: bioinformatics, genomics, omics, ai"
+  },
+  "nature-com-naturecareers-job-12866868-postdoctoral-research-fellow": {
+   "id": "nature-com-naturecareers-job-12866868-postdoctoral-research-fellow",
+   "title": "Postdoctoral Research Fellow",
+   "url": "https://www.nature.com/naturecareers/job/12866868/postdoctoral-research-fellow/",
+   "source": "Nature Careers",
+   "institution": "University of Michigan",
+   "country": "ABD",
+   "deadline": "2027-01-16",
+   "topic": "Biyo",
+   "relevance": 2,
+   "matched": [
+    "bioinformatics",
+    "genomics",
+    "omics"
+   ],
+   "langs": [
+    "Python",
+    "R"
+   ],
+   "foundAt": "2026-12-18",
+   "langsChecked": true,
+   "emails": [
+    "liulili@umich.edu"
+   ],
+   "note": "Eşleşen: bioinformatics, genomics, omics"
   }
  },
- "lastRun": "2026-12-17T20:31:37.221Z",
+ "lastRun": "2026-12-18T11:12:40.986Z",
  "log": [
+  "18/12 14:12  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 7 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 23 sn",
   "17/12 23:31  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 7 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 19 sn",
   "17/12 14:37  bot: 90 sayfa (72 açıldı, 18 açılmadı: AcademicPositions, Science Careers, EURAXESS, Quantiki), 4 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 35 sn",
   "17/12 02:01  bot: 90 sayfa (79 açıldı, 11 açılmadı: AcademicPositions, EURAXESS), 7 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 19 sn",
@@ -3783,8 +3838,7 @@
   "12/11 01:39  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 7 aday, 4 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 17 sn",
   "11/11 15:39  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 9 aday, 5 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 15 sn",
   "11/11 00:47  bot: 90 sayfa (72 açıldı, 18 açılmadı: AcademicPositions, Quantiki, Science Careers, EURAXESS), 3 aday, 0 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 18 sn",
-  "10/11 16:25  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 7 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 19 sn",
-  "10/11 03:12  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 6 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 14 sn"
+  "10/11 16:25  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 7 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 19 sn"
  ],
  "repo": "SevdanurGENC/CENG-Postdoc-Radar",
  "lastAdded": 2,
@@ -3800,6 +3854,6 @@
   "candidates": 7,
   "added": 2,
   "backfilled": 0,
-  "seconds": 19
+  "seconds": 23
  }
 }
