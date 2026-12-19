@@ -3780,8 +3780,9 @@
    "note": "Eşleşen: bioinformatics, computational biology, genomics"
   }
  },
- "lastRun": "2026-12-19T10:41:53.163Z",
+ "lastRun": "2026-12-19T19:46:45.822Z",
  "log": [
+  "19/12 22:46  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn",
   "19/12 13:41  bot: 90 sayfa (71 açıldı, 19 açılmadı: AcademicPositions, AcademicTransfer, Science Careers, EURAXESS), 6 aday, 1 yeni ilan, 0 eski ilan okundu, 3 süresi geçmiş ilan silindi, 18 sn",
   "18/12 23:29  bot: 90 sayfa (79 açıldı, 11 açılmadı: AcademicPositions, EURAXESS), 8 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 15 sn",
   "18/12 14:12  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 7 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 23 sn",
@@ -3840,24 +3841,22 @@
   "13/11 16:01  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 15 sn",
   "13/11 01:13  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 3 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 15 sn",
   "12/11 16:42  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 15 sn",
-  "12/11 01:39  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 7 aday, 4 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 17 sn",
-  "11/11 15:39  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 9 aday, 5 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 15 sn"
+  "12/11 01:39  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 7 aday, 4 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 17 sn"
  ],
  "repo": "SevdanurGENC/CENG-Postdoc-Radar",
- "lastAdded": 1,
+ "lastAdded": 0,
  "lastStats": {
   "pages": 90,
-  "ok": 71,
-  "fail": 19,
+  "ok": 73,
+  "fail": 17,
   "failedSources": [
    "AcademicPositions",
-   "AcademicTransfer",
    "Science Careers",
    "EURAXESS"
   ],
-  "candidates": 6,
-  "added": 1,
+  "candidates": 5,
+  "added": 0,
   "backfilled": 0,
-  "seconds": 18
+  "seconds": 21
  }
 }
