@@ -3774,10 +3774,61 @@
     "j.t.jacobsen@medisin.uio.no"
    ],
    "note": "Eşleşen: genomics, omics, single-cell, ai"
+  },
+  "lists-cnsorg-org-hyperkitty-list-comp-neuro-lists-cnsorg-org-thread-AUBNGZRY42JISHY2KMJURCYKWR4JDWEX": {
+   "id": "lists-cnsorg-org-hyperkitty-list-comp-neuro-lists-cnsorg-org-thread-AUBNGZRY42JISHY2KMJURCYKWR4JDWEX",
+   "title": "Postdocs in computational neuroscience and AI at the Network Science Institute, London",
+   "url": "https://lists.cnsorg.org/hyperkitty/list/comp-neuro@lists.cnsorg.org/thread/AUBNGZRY42JISHY2KMJURCYKWR4JDWEX/",
+   "source": "comp-neuro listesi",
+   "institution": "the Network Science Institute",
+   "country": "Birleşik Krallık",
+   "deadline": null,
+   "topic": "Nöro",
+   "relevance": 3,
+   "matched": [
+    "computational neuroscience",
+    "fmri",
+    "neuroscience and ai",
+    "ai"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-22",
+   "langsChecked": true,
+   "emails": [
+    "comp-neuro@lists.cnsorg.org",
+    "petri.giovanni@gmail.com",
+    "comp-neuro@lists.cnsorg.org-AUBNGZRY42JISHY2KMJURCYKWR4JDWEX.mbox.gz"
+   ],
+   "note": "Eşleşen: computational neuroscience, fmri, neuroscience and ai, ai"
+  },
+  "euraxess-ec-europa-eu-jobs-489361": {
+   "id": "euraxess-ec-europa-eu-jobs-489361",
+   "title": "Postdoctoral Researcher in Population Genomics of Honeybee resistance to Varroa destructor",
+   "url": "https://euraxess.ec.europa.eu/jobs/489361",
+   "source": "EURAXESS",
+   "institution": "Number of offers: 1, Sweden, Sveriges Lantbruksuniversitet",
+   "country": "İsveç",
+   "deadline": "2027-01-04",
+   "topic": "Biyo",
+   "relevance": 3,
+   "matched": [
+    "bioinformatics",
+    "genomics",
+    "omics"
+   ],
+   "langs": [
+    "Python",
+    "R"
+   ],
+   "foundAt": "2026-12-22",
+   "langsChecked": true,
+   "emails": [],
+   "note": "Eşleşen: bioinformatics, genomics, omics"
   }
  },
- "lastRun": "2026-12-21T22:58:50.895Z",
+ "lastRun": "2026-12-22T12:36:35.465Z",
  "log": [
+  "22/12 15:36  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 6 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn",
   "22/12 01:58  bot: 90 sayfa (65 açıldı, 25 açılmadı: AcademicPositions, AcademicTransfer, EURAXESS, AcademicJobsOnline), 7 aday, 2 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 22 sn",
   "21/12 15:53  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 6 aday, 1 yeni ilan, 0 eski ilan okundu, 2 süresi geçmiş ilan silindi, 23 sn",
   "20/12 22:58  bot: 90 sayfa (72 açıldı, 18 açılmadı: AcademicPositions, Science Careers, Bernstein Network, EURAXESS), 5 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn",
@@ -3836,24 +3887,22 @@
   "15/11 23:59  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 3 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 15 sn",
   "15/11 15:40  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 2 aday, 0 yeni ilan, 0 eski ilan okundu, 2 süresi geçmiş ilan silindi, 17 sn",
   "14/11 23:39  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 14 sn",
-  "14/11 15:06  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 3 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 15 sn",
-  "14/11 00:56  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 2 yeni ilan, 0 eski ilan okundu, 3 süresi geçmiş ilan silindi, 17 sn"
+  "14/11 15:06  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 3 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 15 sn"
  ],
  "repo": "SevdanurGENC/CENG-Postdoc-Radar",
  "lastAdded": 2,
  "lastStats": {
   "pages": 90,
-  "ok": 65,
-  "fail": 25,
+  "ok": 73,
+  "fail": 17,
   "failedSources": [
    "AcademicPositions",
-   "AcademicTransfer",
-   "EURAXESS",
-   "AcademicJobsOnline"
+   "Science Careers",
+   "EURAXESS"
   ],
-  "candidates": 7,
+  "candidates": 6,
   "added": 2,
   "backfilled": 0,
-  "seconds": 22
+  "seconds": 21
  }
 }
