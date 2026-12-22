@@ -1685,29 +1685,6 @@
    ],
    "note": "Eşleşen: computational biology, genomics, omics"
   },
-  "nature-com-naturecareers-job-12867189-postdoctoral-positions-sustainable-and-ai-driven-software-development": {
-   "id": "nature-com-naturecareers-job-12867189-postdoctoral-positions-sustainable-and-ai-driven-software-development",
-   "title": "Postdoctoral positions Sustainable and AI-Driven Software Development",
-   "url": "https://www.nature.com/naturecareers/job/12867189/postdoctoral-positions-sustainable-and-ai-driven-software-development/",
-   "source": "Nature Careers",
-   "institution": "University of Southern Denmark (SDU)",
-   "country": "Danimarka",
-   "deadline": "2026-12-08",
-   "topic": "Yazılım",
-   "relevance": 3,
-   "matched": [
-    "software quality",
-    "software engineering",
-    "empirical software engineering",
-    "artificial intelligence",
-    "ai"
-   ],
-   "langs": [],
-   "foundAt": "2026-11-25",
-   "langsChecked": true,
-   "emails": [],
-   "note": "Eşleşen: software quality, software engineering, empirical software engineering, artificial intelligence"
-  },
   "lists-cnsorg-org-hyperkitty-list-comp-neuro-lists-cnsorg-org-thread-M3KG65CAV25PTLA7PMKY6TQD3NDONK2Z": {
    "id": "lists-cnsorg-org-hyperkitty-list-comp-neuro-lists-cnsorg-org-thread-M3KG65CAV25PTLA7PMKY6TQD3NDONK2Z",
    "title": "PhD, RA, and postdoctoral positions in \"fully\" neural cognition at the University of Rochester",
@@ -3824,10 +3801,58 @@
    "langsChecked": true,
    "emails": [],
    "note": "Eşleşen: bioinformatics, genomics, omics"
+  },
+  "euraxess-ec-europa-eu-jobs-489685": {
+   "id": "euraxess-ec-europa-eu-jobs-489685",
+   "title": "Postdoctoral Researcher in Digital Economics or Digital Platform Management – 12-month fixed-term contract",
+   "url": "https://euraxess.ec.europa.eu/jobs/489685",
+   "source": "EURAXESS",
+   "institution": "IMT - Institut Mines-Télécom",
+   "country": "Fransa",
+   "deadline": "2027-01-30",
+   "topic": "Biyo",
+   "relevance": 3,
+   "matched": [
+    "omics",
+    "nlp",
+    "ai"
+   ],
+   "langs": [
+    "Python",
+    "R"
+   ],
+   "foundAt": "2026-12-23",
+   "langsChecked": true,
+   "emails": [
+    "recrutements@imtbs-tsp.eu"
+   ],
+   "note": "Eşleşen: omics, nlp, ai"
+  },
+  "euraxess-ec-europa-eu-jobs-489695": {
+   "id": "euraxess-ec-europa-eu-jobs-489695",
+   "title": "Research fellowship",
+   "url": "https://euraxess.ec.europa.eu/jobs/489695",
+   "source": "EURAXESS",
+   "institution": "Instituto de Investigação e Inovação em Saúde da Universidade do Porto (i3S)",
+   "country": "Portekiz",
+   "deadline": "2027-01-07",
+   "topic": "Biyo",
+   "relevance": 2,
+   "matched": [
+    "biomedical"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-23",
+   "langsChecked": true,
+   "emails": [
+    "rh.i3s@i3s.up.pt"
+   ],
+   "note": "Eşleşen: biomedical"
   }
  },
- "lastRun": "2026-12-22T12:36:35.465Z",
+ "lastRun": "2026-12-22T21:25:15.184Z",
  "log": [
+  "23/12 00:25  bot: 90 sayfa (79 açıldı, 11 açılmadı: AcademicPositions, EURAXESS), 7 aday, 2 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 21 sn",
   "22/12 15:36  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 6 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn",
   "22/12 01:58  bot: 90 sayfa (65 açıldı, 25 açılmadı: AcademicPositions, AcademicTransfer, EURAXESS, AcademicJobsOnline), 7 aday, 2 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 22 sn",
   "21/12 15:53  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 6 aday, 1 yeni ilan, 0 eski ilan okundu, 2 süresi geçmiş ilan silindi, 23 sn",
@@ -3886,21 +3911,19 @@
   "16/11 16:33  bot: 90 sayfa (74 açıldı, 16 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 3 yeni ilan, 0 eski ilan okundu, 2 süresi geçmiş ilan silindi, 20 sn",
   "15/11 23:59  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 3 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 15 sn",
   "15/11 15:40  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 2 aday, 0 yeni ilan, 0 eski ilan okundu, 2 süresi geçmiş ilan silindi, 17 sn",
-  "14/11 23:39  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 14 sn",
-  "14/11 15:06  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 3 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 15 sn"
+  "14/11 23:39  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 14 sn"
  ],
  "repo": "SevdanurGENC/CENG-Postdoc-Radar",
  "lastAdded": 2,
  "lastStats": {
   "pages": 90,
-  "ok": 73,
-  "fail": 17,
+  "ok": 79,
+  "fail": 11,
   "failedSources": [
    "AcademicPositions",
-   "Science Careers",
    "EURAXESS"
   ],
-  "candidates": 6,
+  "candidates": 7,
   "added": 2,
   "backfilled": 0,
   "seconds": 21
