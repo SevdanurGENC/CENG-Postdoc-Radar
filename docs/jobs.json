@@ -176,29 +176,6 @@
    ],
    "note": "Eşleşen: multi-omics, omics, machine learning, ai"
   },
-  "nature-com-naturecareers-job-12865589-postdoctoral-associate-clinical-bioinformatics": {
-   "id": "nature-com-naturecareers-job-12865589-postdoctoral-associate-clinical-bioinformatics",
-   "title": "Postdoctoral Associate - Clinical Bioinformatics",
-   "url": "https://www.nature.com/naturecareers/job/12865589/postdoctoral-associate-clinical-bioinformatics/",
-   "source": "Nature Careers",
-   "institution": "Baylor College of Medicine (BCM)",
-   "country": "ABD",
-   "deadline": "2026-12-09",
-   "topic": "Biyo",
-   "relevance": 3,
-   "matched": [
-    "bioinformatics",
-    "clinical data",
-    "biostatistics",
-    "machine learning",
-    "artificial intelligence"
-   ],
-   "langs": [],
-   "foundAt": "2026-10-29",
-   "langsChecked": true,
-   "emails": [],
-   "note": "Eşleşen: bioinformatics, clinical data, biostatistics, machine learning"
-  },
   "nature-com-naturecareers-job-12864661-postdoctoral-scholar-in-visual-system-neurobiology-and-multi-omics": {
    "id": "nature-com-naturecareers-job-12864661-postdoctoral-scholar-in-visual-system-neurobiology-and-multi-omics",
    "title": "Postdoctoral Scholar in Visual System Neurobiology & Multi-Omics",
@@ -1708,29 +1685,6 @@
     "comp-neuro@lists.cnsorg.org-M3KG65CAV25PTLA7PMKY6TQD3NDONK2Z.mbox.gz"
    ],
    "note": "Eşleşen: neural network, data science"
-  },
-  "quantiki-org-position-postdoctoral-positions-multipartite-entanglement-and-quantum-communication": {
-   "id": "quantiki-org-position-postdoctoral-positions-multipartite-entanglement-and-quantum-communication",
-   "title": "Postdoctoral Positions in Multipartite Entanglement and Quantum Communication",
-   "url": "https://www.quantiki.org/position/postdoctoral-positions-multipartite-entanglement-and-quantum-communication",
-   "source": "Quantiki",
-   "institution": "",
-   "country": "Almanya",
-   "deadline": "2026-12-09",
-   "topic": "Kuantum",
-   "relevance": 2,
-   "matched": [
-    "quantum information",
-    "quantum error correction",
-    "quantum technologies"
-   ],
-   "langs": [],
-   "foundAt": "2026-11-25",
-   "langsChecked": true,
-   "emails": [
-    "zahra.raissi@uni-muenster.de"
-   ],
-   "note": "Eşleşen: quantum information, quantum error correction, quantum technologies"
   },
   "quantiki-org-position-research-scientist-theory-online-decoders": {
    "id": "quantiki-org-position-research-scientist-theory-online-decoders",
@@ -3848,10 +3802,55 @@
     "rh.i3s@i3s.up.pt"
    ],
    "note": "Eşleşen: biomedical"
+  },
+  "lists-cnsorg-org-hyperkitty-list-comp-neuro-lists-cnsorg-org-thread-GGVYNOCPJDU5OUR4S7RSMOU7TI7GIDWY": {
+   "id": "lists-cnsorg-org-hyperkitty-list-comp-neuro-lists-cnsorg-org-thread-GGVYNOCPJDU5OUR4S7RSMOU7TI7GIDWY",
+   "title": "Postdoc position in human single-neuron research (Bonn, Germany)",
+   "url": "https://lists.cnsorg.org/hyperkitty/list/comp-neuro@lists.cnsorg.org/thread/GGVYNOCPJDU5OUR4S7RSMOU7TI7GIDWY/",
+   "source": "comp-neuro listesi",
+   "institution": "",
+   "country": "Almanya",
+   "deadline": null,
+   "topic": "Nöro",
+   "relevance": 2,
+   "matched": [
+    "computational neuroscience"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-24",
+   "langsChecked": true,
+   "emails": [
+    "comp-neuro@lists.cnsorg.org",
+    "lukas.kunz@ukbonn.de",
+    "comp-neuro@lists.cnsorg.org-GGVYNOCPJDU5OUR4S7RSMOU7TI7GIDWY.mbox.gz"
+   ],
+   "note": "Eşleşen: computational neuroscience"
+  },
+  "euraxess-ec-europa-eu-jobs-489974": {
+   "id": "euraxess-ec-europa-eu-jobs-489974",
+   "title": "R1 Predoctoral Researcher (Translational Molecular Pathology Group)",
+   "url": "https://euraxess.ec.europa.eu/jobs/489974",
+   "source": "EURAXESS",
+   "institution": "Fundació Hospital Universitari Vall d'Hebron- Institut de recerca",
+   "country": "İspanya",
+   "deadline": "2027-01-05",
+   "topic": "Biyo",
+   "relevance": 2,
+   "matched": [
+    "pathology"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-24",
+   "langsChecked": true,
+   "emails": [
+    "lopd@vhir.org"
+   ],
+   "note": "Eşleşen: pathology"
   }
  },
- "lastRun": "2026-12-23T12:13:11.497Z",
+ "lastRun": "2026-12-23T21:17:00.122Z",
  "log": [
+  "24/12 00:17  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 6 aday, 2 yeni ilan, 0 eski ilan okundu, 2 süresi geçmiş ilan silindi, 32 sn",
   "23/12 15:13  bot: 90 sayfa (65 açıldı, 25 açılmadı: AcademicPositions, AcademicTransfer, EURAXESS, AcademicJobsOnline), 5 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 24 sn",
   "23/12 00:25  bot: 90 sayfa (79 açıldı, 11 açılmadı: AcademicPositions, EURAXESS), 7 aday, 2 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 21 sn",
   "22/12 15:36  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 6 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn",
@@ -3910,24 +3909,22 @@
   "17/11 17:18  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn",
   "17/11 03:11  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 3 yeni ilan, 0 eski ilan okundu, 3 süresi geçmiş ilan silindi, 16 sn",
   "16/11 16:33  bot: 90 sayfa (74 açıldı, 16 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 3 yeni ilan, 0 eski ilan okundu, 2 süresi geçmiş ilan silindi, 20 sn",
-  "15/11 23:59  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 3 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 15 sn",
-  "15/11 15:40  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 2 aday, 0 yeni ilan, 0 eski ilan okundu, 2 süresi geçmiş ilan silindi, 17 sn"
+  "15/11 23:59  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 3 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 15 sn"
  ],
  "repo": "SevdanurGENC/CENG-Postdoc-Radar",
- "lastAdded": 0,
+ "lastAdded": 2,
  "lastStats": {
   "pages": 90,
-  "ok": 65,
-  "fail": 25,
+  "ok": 73,
+  "fail": 17,
   "failedSources": [
    "AcademicPositions",
-   "AcademicTransfer",
-   "EURAXESS",
-   "AcademicJobsOnline"
+   "Science Careers",
+   "EURAXESS"
   ],
-  "candidates": 5,
-  "added": 0,
+  "candidates": 6,
+  "added": 2,
   "backfilled": 0,
-  "seconds": 24
+  "seconds": 32
  }
 }
