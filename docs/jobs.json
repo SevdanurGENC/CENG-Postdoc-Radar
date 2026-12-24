@@ -3846,10 +3846,33 @@
     "lopd@vhir.org"
    ],
    "note": "Eşleşen: pathology"
+  },
+  "euraxess-ec-europa-eu-jobs-490428": {
+   "id": "euraxess-ec-europa-eu-jobs-490428",
+   "title": "EF, Researcher on the project »FAIRGENs«",
+   "url": "https://euraxess.ec.europa.eu/jobs/490428",
+   "source": "EURAXESS",
+   "institution": "University of Ljubljana / Univerza v Ljubljani",
+   "country": "Slovenya",
+   "deadline": "2027-01-21",
+   "topic": "Biyo",
+   "relevance": 2,
+   "matched": [
+    "omics"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-24",
+   "langsChecked": true,
+   "emails": [
+    "luka.lah@ef.uni-lj.si",
+    "prijava@fmf.uni-lj.si"
+   ],
+   "note": "Eşleşen: omics"
   }
  },
- "lastRun": "2026-12-23T21:17:00.122Z",
+ "lastRun": "2026-12-24T12:21:39.320Z",
  "log": [
+  "24/12 15:21  bot: 90 sayfa (79 açıldı, 11 açılmadı: AcademicPositions, EURAXESS), 7 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 20 sn",
   "24/12 00:17  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 6 aday, 2 yeni ilan, 0 eski ilan okundu, 2 süresi geçmiş ilan silindi, 32 sn",
   "23/12 15:13  bot: 90 sayfa (65 açıldı, 25 açılmadı: AcademicPositions, AcademicTransfer, EURAXESS, AcademicJobsOnline), 5 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 24 sn",
   "23/12 00:25  bot: 90 sayfa (79 açıldı, 11 açılmadı: AcademicPositions, EURAXESS), 7 aday, 2 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 21 sn",
@@ -3908,23 +3931,21 @@
   "18/11 02:29  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 2 yeni ilan, 0 eski ilan okundu, 2 süresi geçmiş ilan silindi, 16 sn",
   "17/11 17:18  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn",
   "17/11 03:11  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 3 yeni ilan, 0 eski ilan okundu, 3 süresi geçmiş ilan silindi, 16 sn",
-  "16/11 16:33  bot: 90 sayfa (74 açıldı, 16 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 3 yeni ilan, 0 eski ilan okundu, 2 süresi geçmiş ilan silindi, 20 sn",
-  "15/11 23:59  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 3 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 15 sn"
+  "16/11 16:33  bot: 90 sayfa (74 açıldı, 16 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 3 yeni ilan, 0 eski ilan okundu, 2 süresi geçmiş ilan silindi, 20 sn"
  ],
  "repo": "SevdanurGENC/CENG-Postdoc-Radar",
- "lastAdded": 2,
+ "lastAdded": 1,
  "lastStats": {
   "pages": 90,
-  "ok": 73,
-  "fail": 17,
+  "ok": 79,
+  "fail": 11,
   "failedSources": [
    "AcademicPositions",
-   "Science Careers",
    "EURAXESS"
   ],
-  "candidates": 6,
-  "added": 2,
+  "candidates": 7,
+  "added": 1,
   "backfilled": 0,
-  "seconds": 32
+  "seconds": 20
  }
 }
