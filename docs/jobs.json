@@ -152,30 +152,6 @@
    "emails": [],
    "note": "Eşleşen: bioinformatics, computational biology, genomics"
   },
-  "nature-com-naturecareers-job-12865597-postdoctoral-fellow-in-spatial-biology-LinkSource-PremiumListing": {
-   "id": "nature-com-naturecareers-job-12865597-postdoctoral-fellow-in-spatial-biology-LinkSource-PremiumListing",
-   "title": "Postdoctoral Fellow in Spatial Biology",
-   "url": "https://www.nature.com/naturecareers/job/12865597/postdoctoral-fellow-in-spatial-biology/?LinkSource=PremiumListing",
-   "source": "Nature Careers",
-   "institution": "Icahn School of Medicine at Mount S",
-   "country": "ABD",
-   "deadline": "2026-12-11",
-   "topic": "Biyo",
-   "relevance": 2,
-   "matched": [
-    "multi-omics",
-    "omics",
-    "machine learning",
-    "ai"
-   ],
-   "langs": [],
-   "foundAt": "2026-10-29",
-   "langsChecked": true,
-   "emails": [
-    "guo-cheng.yuan@mssm.edu"
-   ],
-   "note": "Eşleşen: multi-omics, omics, machine learning, ai"
-  },
   "nature-com-naturecareers-job-12864661-postdoctoral-scholar-in-visual-system-neurobiology-and-multi-omics": {
    "id": "nature-com-naturecareers-job-12864661-postdoctoral-scholar-in-visual-system-neurobiology-and-multi-omics",
    "title": "Postdoctoral Scholar in Visual System Neurobiology & Multi-Omics",
@@ -920,30 +896,6 @@
    ],
    "note": "Eşleşen: omics"
   },
-  "nature-com-naturecareers-job-12865597-postdoctoral-fellow-in-spatial-biology": {
-   "id": "nature-com-naturecareers-job-12865597-postdoctoral-fellow-in-spatial-biology",
-   "title": "Postdoctoral Fellow in Spatial Biology",
-   "url": "https://www.nature.com/naturecareers/job/12865597/postdoctoral-fellow-in-spatial-biology/",
-   "source": "Nature Careers",
-   "institution": "Icahn School of Medicine at Mount S",
-   "country": "ABD",
-   "deadline": "2026-12-11",
-   "topic": "Biyo",
-   "relevance": 2,
-   "matched": [
-    "multi-omics",
-    "omics",
-    "machine learning",
-    "ai"
-   ],
-   "langs": [],
-   "foundAt": "2026-11-13",
-   "langsChecked": true,
-   "emails": [
-    "guo-cheng.yuan@mssm.edu"
-   ],
-   "note": "Eşleşen: multi-omics, omics, machine learning, ai"
-  },
   "quantiki-org-position-research-fellows-quantum-many-body-physics": {
    "id": "quantiki-org-position-research-fellows-quantum-many-body-physics",
    "title": "Research Fellows in Quantum Many-Body Physics",
@@ -1352,32 +1304,6 @@
     "raluca.reynolds@imperial.ac.uk"
    ],
    "note": "Eşleşen: ai"
-  },
-  "nature-com-naturecareers-job-12866942-postdoctoral-researcher-m-f-d-bioinformatics-institute-for-cardiogenetics": {
-   "id": "nature-com-naturecareers-job-12866942-postdoctoral-researcher-m-f-d-bioinformatics-institute-for-cardiogenetics",
-   "title": "Postdoctoral Researcher (m/f/d) Bioinformatics – Institute for Cardiogenetics",
-   "url": "https://www.nature.com/naturecareers/job/12866942/postdoctoral-researcher-m-f-d-bioinformatics-institute-for-cardiogenetics/",
-   "source": "Nature Careers",
-   "institution": "University Medical Center Schleswig-Holstein (UKSH)",
-   "country": "Almanya",
-   "deadline": "2026-12-11",
-   "topic": "Biyo",
-   "relevance": 3,
-   "matched": [
-    "bioinformatics",
-    "computational biology",
-    "genomics",
-    "data science"
-   ],
-   "langs": [
-    "Python",
-    "R",
-    "Linux"
-   ],
-   "foundAt": "2026-11-19",
-   "langsChecked": true,
-   "emails": [],
-   "note": "Eşleşen: bioinformatics, computational biology, genomics, data science"
   },
   "ure-com-naturecareers-job-12866452-postdoctoral-position-in-bioinformatics-and-gene-regulation-LinkSource-PremiumListing": {
    "id": "ure-com-naturecareers-job-12866452-postdoctoral-position-in-bioinformatics-and-gene-regulation-LinkSource-PremiumListing",
@@ -3919,8 +3845,9 @@
    "note": "Eşleşen: machine learning, ai"
   }
  },
- "lastRun": "2026-12-25T12:06:39.749Z",
+ "lastRun": "2026-12-25T21:16:38.542Z",
  "log": [
+  "26/12 00:16  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 0 yeni ilan, 0 eski ilan okundu, 3 süresi geçmiş ilan silindi, 18 sn",
   "25/12 15:06  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 7 aday, 3 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 20 sn",
   "25/12 00:15  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 0 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 17 sn",
   "24/12 15:21  bot: 90 sayfa (79 açıldı, 11 açılmadı: AcademicPositions, EURAXESS), 7 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 20 sn",
@@ -3979,11 +3906,10 @@
   "19/11 17:21  bot: 90 sayfa (79 açıldı, 11 açılmadı: AcademicPositions, EURAXESS), 3 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 18 sn",
   "19/11 01:55  bot: 90 sayfa (79 açıldı, 11 açılmadı: AcademicPositions, EURAXESS), 6 aday, 4 yeni ilan, 0 eski ilan okundu, 3 süresi geçmiş ilan silindi, 19 sn",
   "18/11 16:52  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 3 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 14 sn",
-  "18/11 02:29  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 2 yeni ilan, 0 eski ilan okundu, 2 süresi geçmiş ilan silindi, 16 sn",
-  "17/11 17:18  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn"
+  "18/11 02:29  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 2 yeni ilan, 0 eski ilan okundu, 2 süresi geçmiş ilan silindi, 16 sn"
  ],
  "repo": "SevdanurGENC/CENG-Postdoc-Radar",
- "lastAdded": 3,
+ "lastAdded": 0,
  "lastStats": {
   "pages": 90,
   "ok": 73,
@@ -3993,9 +3919,9 @@
    "Science Careers",
    "EURAXESS"
   ],
-  "candidates": 7,
-  "added": 3,
+  "candidates": 4,
+  "added": 0,
   "backfilled": 0,
-  "seconds": 20
+  "seconds": 18
  }
 }
