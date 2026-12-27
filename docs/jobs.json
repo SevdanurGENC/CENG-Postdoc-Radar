@@ -3845,8 +3845,9 @@
    "note": "Eşleşen: radiology"
   }
  },
- "lastRun": "2026-12-27T11:43:56.018Z",
+ "lastRun": "2026-12-27T20:36:25.410Z",
  "log": [
+  "27/12 23:36  bot: 90 sayfa (72 açıldı, 18 açılmadı: AcademicPositions, Science Careers, EURAXESS, Bernstein Network), 4 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 30 sn",
   "27/12 14:43  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 0 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 19 sn",
   "26/12 23:05  bot: 90 sayfa (68 açıldı, 22 açılmadı: AcademicPositions, AcademicTransfer, AcademicJobsOnline), 5 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn",
   "26/12 14:37  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn",
@@ -3905,23 +3906,23 @@
   "21/11 16:26  bot: 90 sayfa (66 açıldı, 24 açılmadı: AcademicPositions, Quantiki, CRA Career Center, Science Careers, EURAXESS), 3 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 70 sn",
   "21/11 01:38  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 2 aday, 0 yeni ilan, 0 eski ilan okundu, 3 süresi geçmiş ilan silindi, 17 sn",
   "20/11 16:57  bot: 90 sayfa (70 açıldı, 20 açılmadı: AcademicPositions, AcademicTransfer, Science Careers, EURAXESS), 5 aday, 3 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 16 sn",
-  "20/11 02:00  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 2 aday, 0 yeni ilan, 0 eski ilan okundu, 3 süresi geçmiş ilan silindi, 14 sn",
-  "19/11 17:21  bot: 90 sayfa (79 açıldı, 11 açılmadı: AcademicPositions, EURAXESS), 3 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 18 sn"
+  "20/11 02:00  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 2 aday, 0 yeni ilan, 0 eski ilan okundu, 3 süresi geçmiş ilan silindi, 14 sn"
  ],
  "repo": "SevdanurGENC/CENG-Postdoc-Radar",
  "lastAdded": 0,
  "lastStats": {
   "pages": 90,
-  "ok": 73,
-  "fail": 17,
+  "ok": 72,
+  "fail": 18,
   "failedSources": [
    "AcademicPositions",
    "Science Careers",
-   "EURAXESS"
+   "EURAXESS",
+   "Bernstein Network"
   ],
   "candidates": 4,
   "added": 0,
   "backfilled": 0,
-  "seconds": 19
+  "seconds": 30
  }
 }
