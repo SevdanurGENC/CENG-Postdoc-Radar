@@ -340,26 +340,6 @@
    "emails": [],
    "note": "Eşleşen: computational biology, drug discovery, machine learning, artificial intelligence"
   },
-  "nature-com-naturecareers-job-12865725-postdoctoral-research-associate-biostatistics": {
-   "id": "nature-com-naturecareers-job-12865725-postdoctoral-research-associate-biostatistics",
-   "title": "Postdoctoral Research Associate - Biostatistics",
-   "url": "https://www.nature.com/naturecareers/job/12865725/postdoctoral-research-associate-biostatistics/",
-   "source": "Nature Careers",
-   "institution": "St Jude Children's Research Hospital",
-   "country": "ABD",
-   "deadline": "2026-12-13",
-   "topic": "Biyo",
-   "relevance": 3,
-   "matched": [
-    "biostatistics",
-    "machine learning"
-   ],
-   "langs": [],
-   "foundAt": "2026-10-29",
-   "langsChecked": true,
-   "emails": [],
-   "note": "Eşleşen: biostatistics, machine learning"
-  },
   "nature-com-naturecareers-job-12866113-postdoctoral-research-associate-radiology": {
    "id": "nature-com-naturecareers-job-12866113-postdoctoral-research-associate-radiology",
    "title": "Postdoctoral Research Associate - Radiology",
@@ -991,29 +971,6 @@
    "emails": [],
    "note": "Eşleşen: genomics, omics, pathology"
   },
-  "quantiki-org-position-postdoctoral-positions-quantum-computing-and-ai-universit-C3-A9-de-sherbrooke": {
-   "id": "quantiki-org-position-postdoctoral-positions-quantum-computing-and-ai-universit-C3-A9-de-sherbrooke",
-   "title": "Postdoctoral Positions in Quantum Computing and AI — Université de Sherbrooke",
-   "url": "https://www.quantiki.org/position/postdoctoral-positions-quantum-computing-and-ai-universit%C3%A9-de-sherbrooke",
-   "source": "Quantiki",
-   "institution": "Institut quantique",
-   "country": "Kanada",
-   "deadline": "2026-12-13",
-   "topic": "Kuantum",
-   "relevance": 3,
-   "matched": [
-    "quantum computing",
-    "quantum machine learning",
-    "quantum algorithm",
-    "machine learning",
-    "artificial intelligence"
-   ],
-   "langs": [],
-   "foundAt": "2026-11-15",
-   "langsChecked": true,
-   "emails": [],
-   "note": "Eşleşen: quantum computing, quantum machine learning, quantum algorithm, machine learning"
-  },
   "nature-com-naturecareers-job-12866463-postdoctoral-researcher-in-university-scale-hpc-and-ai-systems": {
    "id": "nature-com-naturecareers-job-12866463-postdoctoral-researcher-in-university-scale-hpc-and-ai-systems",
    "title": "Postdoctoral Researcher in University-Scale HPC and AI Systems",
@@ -1035,30 +992,6 @@
    "langsChecked": true,
    "emails": [],
    "note": "Eşleşen: ai"
-  },
-  "nature-com-naturecareers-job-12865693-postdoc-in-machine-learning-for-molecules-and-materials": {
-   "id": "nature-com-naturecareers-job-12865693-postdoc-in-machine-learning-for-molecules-and-materials",
-   "title": "Postdoc in Machine Learning for Molecules and Materials",
-   "url": "https://www.nature.com/naturecareers/job/12865693/postdoc-in-machine-learning-for-molecules-and-materials/",
-   "source": "Nature Careers",
-   "institution": "University of Luxembourg",
-   "country": "Lüksemburg",
-   "deadline": "2026-12-13",
-   "topic": "ML",
-   "relevance": 2,
-   "matched": [
-    "machine learning",
-    "foundation model"
-   ],
-   "langs": [
-    "Python",
-    "PyTorch",
-    "JAX"
-   ],
-   "foundAt": "2026-11-16",
-   "langsChecked": true,
-   "emails": [],
-   "note": "Eşleşen: machine learning, foundation model"
   },
   "euraxess-ec-europa-eu-jobs-480711": {
    "id": "euraxess-ec-europa-eu-jobs-480711",
@@ -3845,8 +3778,9 @@
    "note": "Eşleşen: radiology"
   }
  },
- "lastRun": "2026-12-27T20:36:25.410Z",
+ "lastRun": "2026-12-28T14:07:21.896Z",
  "log": [
+  "28/12 17:07  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 0 yeni ilan, 0 eski ilan okundu, 3 süresi geçmiş ilan silindi, 25 sn",
   "27/12 23:36  bot: 90 sayfa (72 açıldı, 18 açılmadı: AcademicPositions, Science Careers, EURAXESS, Bernstein Network), 4 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 30 sn",
   "27/12 14:43  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 0 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 19 sn",
   "26/12 23:05  bot: 90 sayfa (68 açıldı, 22 açılmadı: AcademicPositions, AcademicTransfer, AcademicJobsOnline), 5 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 21 sn",
@@ -3905,24 +3839,22 @@
   "22/11 00:37  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 2 aday, 0 yeni ilan, 0 eski ilan okundu, 2 süresi geçmiş ilan silindi, 18 sn",
   "21/11 16:26  bot: 90 sayfa (66 açıldı, 24 açılmadı: AcademicPositions, Quantiki, CRA Career Center, Science Careers, EURAXESS), 3 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 70 sn",
   "21/11 01:38  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 2 aday, 0 yeni ilan, 0 eski ilan okundu, 3 süresi geçmiş ilan silindi, 17 sn",
-  "20/11 16:57  bot: 90 sayfa (70 açıldı, 20 açılmadı: AcademicPositions, AcademicTransfer, Science Careers, EURAXESS), 5 aday, 3 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 16 sn",
-  "20/11 02:00  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 2 aday, 0 yeni ilan, 0 eski ilan okundu, 3 süresi geçmiş ilan silindi, 14 sn"
+  "20/11 16:57  bot: 90 sayfa (70 açıldı, 20 açılmadı: AcademicPositions, AcademicTransfer, Science Careers, EURAXESS), 5 aday, 3 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 16 sn"
  ],
  "repo": "SevdanurGENC/CENG-Postdoc-Radar",
  "lastAdded": 0,
  "lastStats": {
   "pages": 90,
-  "ok": 72,
-  "fail": 18,
+  "ok": 73,
+  "fail": 17,
   "failedSources": [
    "AcademicPositions",
    "Science Careers",
-   "EURAXESS",
-   "Bernstein Network"
+   "EURAXESS"
   ],
   "candidates": 4,
   "added": 0,
   "backfilled": 0,
-  "seconds": 30
+  "seconds": 25
  }
 }
