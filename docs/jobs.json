@@ -3721,10 +3721,35 @@
     "erik.rosag@jus.uio.no"
    ],
    "note": "Eşleşen: ai"
+  },
+  "euraxess-ec-europa-eu-jobs-490680": {
+   "id": "euraxess-ec-europa-eu-jobs-490680",
+   "title": "Postdoctoral Researcher in Explainable AI for 3D Histopathology in Colon Cancer",
+   "url": "https://euraxess.ec.europa.eu/jobs/490680",
+   "source": "EURAXESS",
+   "institution": "Helmholtz Association of German Research Centres",
+   "country": "Almanya",
+   "deadline": "2027-01-26",
+   "topic": "Biyo",
+   "relevance": 3,
+   "matched": [
+    "pathology",
+    "explainable ai",
+    "ai"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-30",
+   "langsChecked": true,
+   "emails": [
+    "personalabteilung@dkfz.de",
+    "presse@dkfz.de"
+   ],
+   "note": "Eşleşen: pathology, explainable ai, ai"
   }
  },
- "lastRun": "2026-12-29T22:11:08.085Z",
+ "lastRun": "2026-12-30T12:45:35.692Z",
  "log": [
+  "30/12 15:45  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 22 sn",
   "30/12 01:11  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 0 yeni ilan, 0 eski ilan okundu, 5 süresi geçmiş ilan silindi, 21 sn",
   "29/12 16:28  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 0 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 16 sn",
   "29/12 03:36  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 8 aday, 4 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 21 sn",
@@ -3783,11 +3808,10 @@
   "24/11 05:52  bot: 90 sayfa (60 açıldı, 30 açılmadı: AcademicPositions, jobs.ac.uk, Science Careers, EURAXESS), 2 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 10 sn",
   "23/11 18:53  bot: 90 sayfa (60 açıldı, 30 açılmadı: AcademicPositions, jobs.ac.uk, Science Careers, EURAXESS), 3 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 12 sn",
   "23/11 00:43  bot: 90 sayfa (67 açıldı, 23 açılmadı: AcademicPositions, CRA Career Center, Science Careers, EURAXESS), 2 aday, 0 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 40 sn",
-  "22/11 16:16  bot: 90 sayfa (77 açıldı, 13 açılmadı: AcademicPositions, AcademicTransfer, EURAXESS), 3 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 15 sn",
-  "22/11 00:37  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 2 aday, 0 yeni ilan, 0 eski ilan okundu, 2 süresi geçmiş ilan silindi, 18 sn"
+  "22/11 16:16  bot: 90 sayfa (77 açıldı, 13 açılmadı: AcademicPositions, AcademicTransfer, EURAXESS), 3 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 15 sn"
  ],
  "repo": "SevdanurGENC/CENG-Postdoc-Radar",
- "lastAdded": 0,
+ "lastAdded": 1,
  "lastStats": {
   "pages": 90,
   "ok": 73,
@@ -3797,9 +3821,9 @@
    "Science Careers",
    "EURAXESS"
   ],
-  "candidates": 4,
-  "added": 0,
+  "candidates": 5,
+  "added": 1,
   "backfilled": 0,
-  "seconds": 21
+  "seconds": 22
  }
 }
