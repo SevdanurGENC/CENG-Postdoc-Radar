@@ -3720,10 +3720,57 @@
     "presse@dkfz.de"
    ],
    "note": "Eşleşen: pathology, explainable ai, ai"
+  },
+  "nature-com-naturecareers-job-12867320-postdoctoral-scientist-machine-learning-cancer-dynamics-group": {
+   "id": "nature-com-naturecareers-job-12867320-postdoctoral-scientist-machine-learning-cancer-dynamics-group",
+   "title": "Postdoctoral Scientist (Machine Learning) – Cancer Dynamics Group",
+   "url": "https://www.nature.com/naturecareers/job/12867320/postdoctoral-scientist-machine-learning-cancer-dynamics-group/",
+   "source": "Nature Careers",
+   "institution": "CRUK Manchester Institute",
+   "country": "Birleşik Krallık",
+   "deadline": "2027-01-04",
+   "topic": "Biyo",
+   "relevance": 3,
+   "matched": [
+    "bioinformatics",
+    "computational biology",
+    "omics",
+    "machine learning",
+    "deep learning"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-31",
+   "langsChecked": true,
+   "emails": [
+    "samra.turajlic@cruk.manchester.ac.uk"
+   ],
+   "note": "Eşleşen: bioinformatics, computational biology, omics, machine learning"
+  },
+  "nature-com-naturecareers-job-12866769-phd-or-postdoctoral-research-position-in-terahertz-photonics": {
+   "id": "nature-com-naturecareers-job-12866769-phd-or-postdoctoral-research-position-in-terahertz-photonics",
+   "title": "PhD or Postdoctoral Research Position in Terahertz Photonics",
+   "url": "https://www.nature.com/naturecareers/job/12866769/phd-or-postdoctoral-research-position-in-terahertz-photonics/",
+   "source": "Nature Careers",
+   "institution": "Institut National de la Recherche Scientifique (INRS)",
+   "country": "Kanada",
+   "deadline": "2027-01-12",
+   "topic": "Kuantum",
+   "relevance": 2,
+   "matched": [
+    "ai"
+   ],
+   "langs": [],
+   "foundAt": "2026-12-31",
+   "langsChecked": true,
+   "emails": [
+    "luca.razzari@inrs.ca"
+   ],
+   "note": "Eşleşen: ai"
   }
  },
- "lastRun": "2026-12-30T23:51:08.593Z",
+ "lastRun": "2026-12-31T12:59:56.212Z",
  "log": [
+  "31/12 15:59  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 6 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 16 sn",
   "31/12 02:51  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 0 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 19 sn",
   "30/12 15:45  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 22 sn",
   "30/12 01:11  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 0 yeni ilan, 0 eski ilan okundu, 5 süresi geçmiş ilan silindi, 21 sn",
@@ -3782,11 +3829,10 @@
   "25/11 03:35  bot: 90 sayfa (60 açıldı, 30 açılmadı: AcademicPositions, jobs.ac.uk, Science Careers, EURAXESS), 3 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 14 sn",
   "24/11 18:45  bot: 90 sayfa (60 açıldı, 30 açılmadı: AcademicPositions, jobs.ac.uk, Science Careers, EURAXESS), 4 aday, 3 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 11 sn",
   "24/11 05:52  bot: 90 sayfa (60 açıldı, 30 açılmadı: AcademicPositions, jobs.ac.uk, Science Careers, EURAXESS), 2 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 10 sn",
-  "23/11 18:53  bot: 90 sayfa (60 açıldı, 30 açılmadı: AcademicPositions, jobs.ac.uk, Science Careers, EURAXESS), 3 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 12 sn",
-  "23/11 00:43  bot: 90 sayfa (67 açıldı, 23 açılmadı: AcademicPositions, CRA Career Center, Science Careers, EURAXESS), 2 aday, 0 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 40 sn"
+  "23/11 18:53  bot: 90 sayfa (60 açıldı, 30 açılmadı: AcademicPositions, jobs.ac.uk, Science Careers, EURAXESS), 3 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 12 sn"
  ],
  "repo": "SevdanurGENC/CENG-Postdoc-Radar",
- "lastAdded": 0,
+ "lastAdded": 2,
  "lastStats": {
   "pages": 90,
   "ok": 73,
@@ -3796,9 +3842,9 @@
    "Science Careers",
    "EURAXESS"
   ],
-  "candidates": 4,
-  "added": 0,
+  "candidates": 6,
+  "added": 2,
   "backfilled": 0,
-  "seconds": 19
+  "seconds": 16
  }
 }
