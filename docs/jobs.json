@@ -539,27 +539,6 @@
    "emails": [],
    "note": "Eşleşen: biomedical, medical imaging, biomedical informatics, machine learning"
   },
-  "careercenter-cra-org-job-post-doc-position-in-the-department-of-economics-bocconi-university-milano-lombardy-2571": {
-   "id": "careercenter-cra-org-job-post-doc-position-in-the-department-of-economics-bocconi-university-milano-lombardy-2571",
-   "title": "Post-doc Position in the Department of Economics - Bocconi University",
-   "url": "https://careercenter.cra.org/job/post-doc-position-in-the-department-of-economics-bocconi-university-milano-lombardy-2571",
-   "source": "CRA Career Center",
-   "institution": "Bocconi University",
-   "country": "İtalya",
-   "deadline": "2026-12-18",
-   "topic": "Biyo",
-   "relevance": 3,
-   "matched": [
-    "omics",
-    "artificial intelligence",
-    "ai"
-   ],
-   "langs": [],
-   "foundAt": "2026-11-04",
-   "langsChecked": true,
-   "emails": [],
-   "note": "Eşleşen: omics, artificial intelligence, ai"
-  },
   "recareers-job-12866415-nyu-langone-health-postdoctoral-research-fellow-rheumatology-najjar-lab-LinkSource-PremiumListing": {
    "id": "recareers-job-12866415-nyu-langone-health-postdoctoral-research-fellow-rheumatology-najjar-lab-LinkSource-PremiumListing",
    "title": "NYU Langone Health - Postdoctoral Research Fellow – Rheumatology, Najjar Lab",
@@ -999,29 +978,6 @@
     "jane.skok@nyulangone.org"
    ],
    "note": "Eşleşen: bioinformatics, computational biology, genomics, machine learning"
-  },
-  "quantiki-org-position-postdoc-quantum-information-science-and-quantum-many-body-dynamics-jena-university-germany": {
-   "id": "quantiki-org-position-postdoc-quantum-information-science-and-quantum-many-body-dynamics-jena-university-germany",
-   "title": "Postdoc in Quantum Information Science and Quantum Many-Body Dynamics at Jena University, Germany",
-   "url": "https://www.quantiki.org/position/postdoc-quantum-information-science-and-quantum-many-body-dynamics-jena-university-germany",
-   "source": "Quantiki",
-   "institution": "Jena University",
-   "country": "Almanya",
-   "deadline": "2026-12-18",
-   "topic": "Kuantum",
-   "relevance": 2,
-   "matched": [
-    "quantum information",
-    "quantum simulation",
-    "quantum technologies"
-   ],
-   "langs": [],
-   "foundAt": "2026-11-19",
-   "langsChecked": true,
-   "emails": [
-    "martin.gaerttner@uni-jena.de"
-   ],
-   "note": "Eşleşen: quantum information, quantum simulation, quantum technologies"
   },
   "euraxess-ec-europa-eu-jobs-481323": {
    "id": "euraxess-ec-europa-eu-jobs-481323",
@@ -3768,8 +3724,9 @@
    "note": "Eşleşen: computational neuroscience, neuroai, spiking neural network, machine learning"
   }
  },
- "lastRun": "2027-01-01T13:34:33.956Z",
+ "lastRun": "2027-01-01T22:12:11.690Z",
  "log": [
+  "02/01 01:12  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 0 yeni ilan, 0 eski ilan okundu, 2 süresi geçmiş ilan silindi, 15 sn",
   "01/01 16:34  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 5 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 18 sn",
   "01/01 00:50  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 4 aday, 0 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 15 sn",
   "31/12 15:59  bot: 90 sayfa (73 açıldı, 17 açılmadı: AcademicPositions, Science Careers, EURAXESS), 6 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 16 sn",
@@ -3828,11 +3785,10 @@
   "27/11 03:32  bot: 90 sayfa (67 açıldı, 23 açılmadı: AcademicPositions, CRA Career Center, Science Careers, EURAXESS), 2 aday, 1 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 59 sn",
   "26/11 03:15  bot: 90 sayfa (66 açıldı, 24 açılmadı: AcademicPositions, jobs.ac.uk, EURAXESS), 3 aday, 2 yeni ilan, 0 eski ilan okundu, 1 süresi geçmiş ilan silindi, 13 sn",
   "25/11 18:30  bot: 90 sayfa (60 açıldı, 30 açılmadı: AcademicPositions, jobs.ac.uk, Science Careers, EURAXESS), 4 aday, 3 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 28 sn",
-  "25/11 03:35  bot: 90 sayfa (60 açıldı, 30 açılmadı: AcademicPositions, jobs.ac.uk, Science Careers, EURAXESS), 3 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 14 sn",
-  "24/11 18:45  bot: 90 sayfa (60 açıldı, 30 açılmadı: AcademicPositions, jobs.ac.uk, Science Careers, EURAXESS), 4 aday, 3 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 11 sn"
+  "25/11 03:35  bot: 90 sayfa (60 açıldı, 30 açılmadı: AcademicPositions, jobs.ac.uk, Science Careers, EURAXESS), 3 aday, 2 yeni ilan, 0 eski ilan okundu, 0 süresi geçmiş ilan silindi, 14 sn"
  ],
  "repo": "SevdanurGENC/CENG-Postdoc-Radar",
- "lastAdded": 1,
+ "lastAdded": 0,
  "lastStats": {
   "pages": 90,
   "ok": 73,
@@ -3842,9 +3798,9 @@
    "Science Careers",
    "EURAXESS"
   ],
-  "candidates": 5,
-  "added": 1,
+  "candidates": 4,
+  "added": 0,
   "backfilled": 0,
-  "seconds": 18
+  "seconds": 15
  }
 }
